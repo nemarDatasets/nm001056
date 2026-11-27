@@ -1,0 +1,16 @@
+onset	duration	type	value	explanation
+0	0	stim_event	start_run	n/a
+0	125	gait_task	FOG_Course	n/a
+60.062	0	stim_event	start_block	n/a
+62.445	4.71	FOG_Trigger	FOG_SH_walking	n/a
+62.445	4.71	FOG_Type	Trembling	n/a
+66.596	0	gait_event	start_walking	n/a
+81.85	3	gait_event	turn_180_R	n/a
+82.635	1.17	FOG_Trigger	FOG_180_R	n/a
+82.635	1.17	FOG_Type	Shuffling	n/a
+99.049	0	gait_event	doorway	n/a
+114.483	7.067	gait_event	turn_180_R	n/a
+115.244	3.741	FOG_Trigger	FOG_180_R	n/a
+115.244	3.741	FOG_Type	Trembling	n/a
+120.751	28.043	Unexpected_movements	festination + almost falls	n/a
+125	23.8	excluded_window	n/a	almost fell at the end

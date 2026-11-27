@@ -1,0 +1,156 @@
+{
+  "group": {
+    "Description": "study group the participant belongs to",
+    "Levels": {
+      "PD": "participant with idiopathic Parkinson's disease and self-reported daily freezing of gait",
+      "HC": "healthy control participant"
+    }
+  },
+  "sex": {
+    "Description": "sex of the participant as reported by the participant",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "age_bin": {
+    "Description": "age of the participant on the moment of participation. The age is binned to avoid participant identification"
+  },
+  "years_education": {
+    "Description": "years that the participant has studied, when starting to count from 6 years old",
+    "Units": "years"
+  },
+  "handedness": {
+    "Description": "handedness of the participant, as reported by the participant",
+    "Levels": {
+      "left": "left-handed",
+      "right": "right-handed"
+    }
+  },
+  "MoCA": {
+    "Description": "Montreal Cognitive Assessment",
+    "TermURL": "doi:10.1111/j.1532-5415.2005.53221.x",
+    "Range": "0 to 30"
+  },
+  "TMTa": {
+    "Description": "Trail Making Test part A",
+    "TermURL": "doi:10.1080/01688639508405143",
+    "Units": "s"
+  },
+  "TMTb": {
+    "Description": "Trail Making Test part B",
+    "TermURL": "doi:10.1080/01688639508405143",
+    "Units": "s"
+  },
+  "HADS_total": {
+    "Description": "total score on the Hospital Anxiety and Depression Scale",
+    "TermURL": "doi:10.1136/bmj.292.6516.344",
+    "Range": "0 to 42"
+  },
+  "HADS_anxiety": {
+    "Description": "anxiety subscore of the Hospital Anxiety and Depression Scale",
+    "TermURL": "doi:10.1136/bmj.292.6516.344",
+    "Range": "0 to 21"
+  },
+  "HADS_depression": {
+    "Description": "depression subscore of the Hospital Anxiety and Depression Scale",
+    "TermURL": "doi:10.1136/bmj.292.6516.344",
+    "Range": "0 to 21"
+  },
+  "anxiety_scores": {
+    "Description": "Levels of self-reported anxiety and insecurity during the various parts of the gait task (e.g., I felt insecure/anxious when performing a turn.). See anxiety_questionnaire.pdf",
+    "Range": "0 to 21"
+  },
+  "H_Y": {
+    "Description": "Hoehn & Yahr stage as judged by HMC",
+    "TermURL": "doi:10.1212/WNL.17.5.427",
+    "Levels": "1 to 5"
+  },
+  "disease_duration": {
+    "Description": "years since diagnosis as reported by the participant on the moment of participation",
+    "Units": "years"
+  },
+  "MDS_UPDRS_III": {
+    "Description": "Movement Disorders Society Unified Parkinson's Disease Rating Scale",
+    "TermURL": "doi:10.1002/mds.22340",
+    "Range": "0 to 132"
+  },
+  "MDS_UPDRS_lateralization": {
+    "Description": "MDS UPDRS III lateralization score, calculated as the difference of the sum of subscores for each side of the body",
+    "TermURL": "doi:10.3389/fneur.2021.711045",
+    "Range": "-44 (left most affected) to +44 (right most affected)"
+  },
+  "LEDD": {
+    "Description": "Levodopa Equivalent Daily Dosage",
+    "Units": "mg"
+  },
+  "NFOGQ": {
+    "Description": "New Freezing of Gait Questionnaire",
+    "TermURL": "doi:10.1016/j.gaitpost.2009.07.108",
+    "Range": "0 to 28"
+  },
+  "NFOGQ_extra": {
+    "Description": "supplementary questions about freezing at doorways, similar to the new freezing of gait questionnaire ('How often do you freeze at doors?'; 'How long does a freezing episode at a door last?').",
+    "Range": "0 to 8"
+  },
+  "walking_distance": {
+    "Description": "The individualized walking distance between the door and the turns based on the walking speed during the practice trial.",
+    "Units": "m"
+  },
+  "comfortlevel_begin": {
+    "Description": "Comfort level regarding the fNIRS cap as reported by the participant at the beginning of the measurement",
+    "Range": "1 (very uncomfortable) to 10 (very comfortable)"
+  },
+  "comfortlevel_end": {
+    "Description": "Comfort level regarding the fNIRS cap as reported by the participant at the end of the measurement",
+    "Range": "1 (very uncomfortable) to 10 (very comfortable)"
+  },
+  "headcircumference": {
+    "Description": "maximal head circumference of the participant",
+    "Units": "cm"
+  },
+  "distance_NzIz": {
+    "Description": "measured distance from nasion to inion",
+    "Units": "cm"
+  },
+  "distance_LPARPA": {
+    "Description": "measured distance from left preauricular point to right preauricular point",
+    "Units": "cm"
+  },
+  "haircolor": {
+    "Description": "hair color as described by the Fischer-Saller scale",
+    "TermURL": "https://en.wikipedia.org/wiki/Human_hair_color",
+    "Levels": {
+      "(almost) bald": "(almost) bald",
+      "white": "white",
+      "gray": "gray",
+      "blond": "blond",
+      "light brown": "light brown",
+      "dark brown": "dark brown",
+      "black": "black",
+      "red": "red"
+    }
+  },
+  "skincolor": {
+    "Description": "skin color as described by the Von Luschan's chromatic scale ",
+    "TermURL": "https://en.wikipedia.org/wiki/Von_Luschan%27s_chromatic_scale",
+    "Levels": {
+      "very light": "very light",
+      "light": "light",
+      "light intermediate": "light intermediate",
+      "dark intermediate": "dark intermediate",
+      "dark": "dark",
+      "very dark": "very dark"
+    }
+  },
+  "included": {
+    "Description": "Participant was included in the final analysis",
+    "Levels": {
+      "0": "excluded",
+      "1": "included"
+    }
+  },
+  "reason_for_exclusion": {
+    "Description": "Reason to exclude the participant from the final analysis if applicable"
+  }
+}

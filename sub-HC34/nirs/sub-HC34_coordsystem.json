@@ -1,0 +1,14 @@
+{
+	"AnatomicalLandmarkCoordinateSystem":"CTF",
+	"AnatomicalLandmarkCoordinateUnits":"mm",
+	"AnatomicalLandmarkCoordinates":{
+		"NAS":[94.277,-0,-0],
+		"LPA":[-6.109,83.229,-0],
+		"RPA":[6.109,-83.229,-0],
+		"Cz":[-11.672,-1.132,129.351],
+		"Iz":[-112.788,-9.095000000000001,-1.018]
+	},
+	"NIRSCoordinateSystem":"CTF",
+	"NIRSCoordinateSystemDescription":"Coordinate system with the origin exactly between LPA and RPA; the x-axis going towards and through the nasion; the y-axis orthogonal to X and in the plane from RPA going to LPA; and the z-axis orthogonal to X and Y, going towards the vertex.",
+	"NIRSCoordinateUnits":"mm"
+}

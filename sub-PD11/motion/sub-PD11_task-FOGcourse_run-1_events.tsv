@@ -1,0 +1,8 @@
+onset	duration	type	value	explanation
+0	0	stim_event	start_run	n/a
+0	104	gait_task	FOG_Course	n/a
+60.046	0	stim_event	start_block	n/a
+63.729	0	gait_event	start_walking	n/a
+81.466	0	gait_event	doorway	n/a
+98.317	3.15	gait_event	turn_180_L	n/a
+104	15.217	excluded_window	n/a	sensor left upper leg loose in last seconds

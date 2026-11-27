@@ -1,0 +1,10 @@
+onset	duration	type	value	explanation
+0	0	stim_event	start_run	n/a
+0	180	gait_task	FOG_Course	n/a
+60.079	0	stim_event	start_block	n/a
+62.262	0	gait_event	start_walking	n/a
+82.183	2.783	gait_event	turn_180_R	n/a
+125.333	2	gait_event	turn_180_L	n/a
+168.533	0	gait_event	stop_walking	n/a
+168.866	0	stim_event	stop_block	n/a
+180	60.25	excluded_window	n/a	xsens signal got lost

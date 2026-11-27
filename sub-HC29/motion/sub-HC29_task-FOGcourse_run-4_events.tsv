@@ -1,0 +1,26 @@
+onset	duration	type	value	explanation
+0	0	stim_event	start_run	n/a
+0	360	gait_task	FOG_Course	n/a
+60.047	0	stim_event	start_block	n/a
+61.814	0	gait_event	start_walking	n/a
+80.364	0	gait_event	doorway	n/a
+96.7	2.267	gait_event	turn_180_L	n/a
+115.304	0	gait_event	doorway	n/a
+131.75	1.65	gait_event	turn_180_R	n/a
+151.7	0	gait_event	stop_walking	n/a
+152.012	0	stim_event	stop_block	n/a
+168.933	0	gait_event	doorway	n/a
+181.85	0	stim_event	start_block	n/a
+184.017	0	gait_event	start_walking	n/a
+201.983	2.15	gait_event	turn_180_R	n/a
+221.15	0	gait_event	doorway	n/a
+237.983	1.967	gait_event	turn_180_L	n/a
+256.2	0	gait_event	doorway	n/a
+273.098	0	stim_event	stop_block	n/a
+273.8	0	gait_event	stop_walking	n/a
+291.7	1.467	gait_event	turn_180_L	n/a
+302.922	0	stim_event	start_block	n/a
+305.222	0	gait_event	start_walking	n/a
+323.074	0	gait_event	doorway	n/a
+339.717	1.833	gait_event	turn_180_L	n/a
+360	34	excluded_window	n/a	xsens signal went drifting

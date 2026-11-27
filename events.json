@@ -1,0 +1,24 @@
+{
+  "type": {
+    "LongName": "Event type",
+    "Description": "Event category that was extracted from the motion data, annotated based on videos, or extracted from the stimulus presentation file generated during the experiment.",
+    "Levels": {
+      "stim_event": "Events that were extracted from the stimulus presentation file generated during the experiment.",
+      "gait_task": "Time period during which the gait task was performed, extracted from the stim_events.",
+      "gait_event": "Behavioral gait event performed by the participant (e.g., starting to walk, turning), defined by the motion data and checked for correctness by looking at the videos",
+      "FOG_Trigger": "Freezing of gait episode, with information about the type of trigger provoking the episode as described by Gilat, 2019. Freezing of gait events were annotated on video by two independent raters (HMC and YAFR), and compared and combined following the guideline of Cockx et al., 2022 using FOGtool (tolerance = 2 s; correction = include).",
+      "FOG_Type": "Freezing of gait episode, with information about the phenotypical presentation of the episode as described by Gilat, 2019. Freezing of gait events were annotated on video by two independent raters (HMC and YAFR), and compared and combined following the guideline of Cockx et al., 2022 using FOGtool (tolerance = 2 s; correction = include).",
+      "Unexpected_movement": "Movement performed by the participant that was not expected according to the gait task (e.g., scratching the head). The description of unexpected movement is given in the explanation column.",
+      "excluded_window": "Time window that was excluded from analysis (e.g. due to drift in motion data). The reason for exclusion is given in the explanation column.",
+      "Unexpected_movements": "Plural annotation variant of Unexpected_movement in source events."
+    }
+  },
+  "value": {
+    "LongName": "Event value",
+    "Description": "Specific value of the event (categorized by event type)."
+  },
+  "explanation": {
+    "LongName": "explanation for excluded window or unexpected movement.",
+    "Description": "Explanation of why a window was excluded from analysis or contained an unexpected movement."
+  }
+}

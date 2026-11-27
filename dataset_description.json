@@ -1,0 +1,34 @@
+{
+  "Name": "Cortical activity measured with fNIRS related to freezing of gait in Parkinsons disease.",
+  "Authors": [
+    "Original Dataset Authors (see SourceDatasets)"
+  ],
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "EthicsApprovals": [
+    "The medical ethics committee Arnhem-Nijmegen approved of the study (NL70915.091.19). All procedures were conducted in the respect of the Declaration of Helsinki and the Medical Research Involving Human Subjects Act (WMO). Data handling followed the General Data Protection Regulation (EU GDPR). All participants provided written informed consent before participating. (osf_preprint_pdf:10.31219/osf.io/uvazs (published Brain Communications 2024 doi:10.1093/braincomms/fcae259 PMC11369826))"
+  ],
+  "Funding": [
+    "Operational Program European Regional Development Fund (OP ERDF) (PROMPT project, PROJ-00872)"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "FieldTrip",
+      "Description": "data2bids converter",
+      "URI": "https://www.fieldtriptoolbox.org",
+      "Version": "14f989924"
+    }
+  ],
+  "License": "CC-BY-SA-4.0",
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.34973/k7ce-6n58"
+    }
+  ],
+  "Version": "1.0.0",
+  "ReferencesAndLinks": [
+    "https://data.ru.nl/collections/di/dcn/DSC_626810_0022_600",
+    "https://doi.org/10.31219/osf.io/uvazs,10.1093/braincomms/fcae259"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

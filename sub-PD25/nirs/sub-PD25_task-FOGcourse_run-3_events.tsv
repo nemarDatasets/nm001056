@@ -1,0 +1,18 @@
+onset	duration	type	value	explanation
+0	0	stim_event	start_run	n/a
+0	260	gait_task	FOG_Course	n/a
+60.051	0	stim_event	start_block	n/a
+62.234	0	gait_event	start_walking	n/a
+80.216	0	gait_event	doorway	n/a
+98.167	2	gait_event	turn_180_L	n/a
+118.723	0	gait_event	doorway	n/a
+137.083	3.533	gait_event	turn_180_R	n/a
+158.867	0	gait_event	stop_walking	n/a
+159.339	0	stim_event	stop_block	n/a
+177.933	0	gait_event	doorway	n/a
+189.173	0	stim_event	start_block	n/a
+190.639	0	gait_event	start_walking	n/a
+206.867	2.683	gait_event	turn_180_R	n/a
+226.703	0	gait_event	doorway	n/a
+245.083	2.2	gait_event	turn_180_L	n/a
+260	27.867	excluded_window	n/a	xsens signal got lost

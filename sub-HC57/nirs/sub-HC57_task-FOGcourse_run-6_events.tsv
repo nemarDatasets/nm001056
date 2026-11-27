@@ -1,0 +1,33 @@
+onset	duration	type	value	explanation
+-0.001	441.786	gait_task	FOG_Course	n/a
+0	0	stim_event	start_run	n/a
+60.021	0	stim_event	start_block	n/a
+61.604	0	gait_event	start_walking	n/a
+82.126	0	gait_event	doorway	n/a
+101.25	1.65	gait_event	turn_180_L	n/a
+122.596	0	gait_event	doorway	n/a
+141.617	1.883	gait_event	turn_180_R	n/a
+163.726	0	gait_event	doorway	n/a
+182.927	0	stim_event	stop_block	n/a
+183.4	0	gait_event	stop_walking	n/a
+185.433	2.183	gait_event	turn_180_L	n/a
+196.235	16.271	Unexpected_movements	moves upper body & talks	n/a
+212.762	0	stim_event	start_block	n/a
+214.778	0	gait_event	start_walking	n/a
+234.566	0	gait_event	doorway	n/a
+254.133	1.683	gait_event	turn_180_R	n/a
+275.316	0	gait_event	doorway	n/a
+294	1.9	gait_event	turn_180_L	n/a
+315.296	0	stim_event	stop_block	n/a
+315.933	0	gait_event	stop_walking	n/a
+318.716	0	gait_event	doorway	n/a
+324.658	4.44	Unexpected_movements	turns around	n/a
+345.135	0	stim_event	start_block	n/a
+346.635	0	gait_event	start_walking	n/a
+364.033	0.717	gait_event	turn_180_R	n/a
+383.696	0	gait_event	doorway	n/a
+401.85	1.55	gait_event	turn_180_L	n/a
+421.056	0	gait_event	doorway	n/a
+439.617	0	gait_event	stop_walking	n/a
+439.765	0	stim_event	stop_block	n/a
+441.786	0	stim_event	stop_run	n/a

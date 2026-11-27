@@ -1,0 +1,681 @@
+name	type	units	sampling_frequency	component	tracked_point	placement	reference_frame
+segment_Pelvis_orientation_Q0	ORNT	n/a	60	quat_x	Pelvis (segment)	n/a	global
+segment_Pelvis_orientation_Q1	ORNT	n/a	60	quat_y	Pelvis (segment)	n/a	global
+segment_Pelvis_orientation_Q2	ORNT	n/a	60	quat_z	Pelvis (segment)	n/a	global
+segment_Pelvis_orientation_Q3	ORNT	n/a	60	quat_w	Pelvis (segment)	n/a	global
+segment_L5_orientation_Q0	ORNT	n/a	60	quat_x	L5 (segment)	n/a	global
+segment_L5_orientation_Q1	ORNT	n/a	60	quat_y	L5 (segment)	n/a	global
+segment_L5_orientation_Q2	ORNT	n/a	60	quat_z	L5 (segment)	n/a	global
+segment_L5_orientation_Q3	ORNT	n/a	60	quat_w	L5 (segment)	n/a	global
+segment_L3_orientation_Q0	ORNT	n/a	60	quat_x	L3 (segment)	n/a	global
+segment_L3_orientation_Q1	ORNT	n/a	60	quat_y	L3 (segment)	n/a	global
+segment_L3_orientation_Q2	ORNT	n/a	60	quat_z	L3 (segment)	n/a	global
+segment_L3_orientation_Q3	ORNT	n/a	60	quat_w	L3 (segment)	n/a	global
+segment_T12_orientation_Q0	ORNT	n/a	60	quat_x	T12 (segment)	n/a	global
+segment_T12_orientation_Q1	ORNT	n/a	60	quat_y	T12 (segment)	n/a	global
+segment_T12_orientation_Q2	ORNT	n/a	60	quat_z	T12 (segment)	n/a	global
+segment_T12_orientation_Q3	ORNT	n/a	60	quat_w	T12 (segment)	n/a	global
+segment_T8_orientation_Q0	ORNT	n/a	60	quat_x	T8 (segment)	n/a	global
+segment_T8_orientation_Q1	ORNT	n/a	60	quat_y	T8 (segment)	n/a	global
+segment_T8_orientation_Q2	ORNT	n/a	60	quat_z	T8 (segment)	n/a	global
+segment_T8_orientation_Q3	ORNT	n/a	60	quat_w	T8 (segment)	n/a	global
+segment_Neck_orientation_Q0	ORNT	n/a	60	quat_x	Neck (segment)	n/a	global
+segment_Neck_orientation_Q1	ORNT	n/a	60	quat_y	Neck (segment)	n/a	global
+segment_Neck_orientation_Q2	ORNT	n/a	60	quat_z	Neck (segment)	n/a	global
+segment_Neck_orientation_Q3	ORNT	n/a	60	quat_w	Neck (segment)	n/a	global
+segment_Head_orientation_Q0	ORNT	n/a	60	quat_x	Head (segment)	n/a	global
+segment_Head_orientation_Q1	ORNT	n/a	60	quat_y	Head (segment)	n/a	global
+segment_Head_orientation_Q2	ORNT	n/a	60	quat_z	Head (segment)	n/a	global
+segment_Head_orientation_Q3	ORNT	n/a	60	quat_w	Head (segment)	n/a	global
+segment_RightShoulder_orientation_Q0	ORNT	n/a	60	quat_x	RightShoulder (segment)	n/a	global
+segment_RightShoulder_orientation_Q1	ORNT	n/a	60	quat_y	RightShoulder (segment)	n/a	global
+segment_RightShoulder_orientation_Q2	ORNT	n/a	60	quat_z	RightShoulder (segment)	n/a	global
+segment_RightShoulder_orientation_Q3	ORNT	n/a	60	quat_w	RightShoulder (segment)	n/a	global
+segment_RightUpperArm_orientation_Q0	ORNT	n/a	60	quat_x	RightUpperArm (segment)	n/a	global
+segment_RightUpperArm_orientation_Q1	ORNT	n/a	60	quat_y	RightUpperArm (segment)	n/a	global
+segment_RightUpperArm_orientation_Q2	ORNT	n/a	60	quat_z	RightUpperArm (segment)	n/a	global
+segment_RightUpperArm_orientation_Q3	ORNT	n/a	60	quat_w	RightUpperArm (segment)	n/a	global
+segment_RightForeArm_orientation_Q0	ORNT	n/a	60	quat_x	RightForeArm (segment)	n/a	global
+segment_RightForeArm_orientation_Q1	ORNT	n/a	60	quat_y	RightForeArm (segment)	n/a	global
+segment_RightForeArm_orientation_Q2	ORNT	n/a	60	quat_z	RightForeArm (segment)	n/a	global
+segment_RightForeArm_orientation_Q3	ORNT	n/a	60	quat_w	RightForeArm (segment)	n/a	global
+segment_RightHand_orientation_Q0	ORNT	n/a	60	quat_x	RightHand (segment)	n/a	global
+segment_RightHand_orientation_Q1	ORNT	n/a	60	quat_y	RightHand (segment)	n/a	global
+segment_RightHand_orientation_Q2	ORNT	n/a	60	quat_z	RightHand (segment)	n/a	global
+segment_RightHand_orientation_Q3	ORNT	n/a	60	quat_w	RightHand (segment)	n/a	global
+segment_LeftShoulder_orientation_Q0	ORNT	n/a	60	quat_x	LeftShoulder (segment)	n/a	global
+segment_LeftShoulder_orientation_Q1	ORNT	n/a	60	quat_y	LeftShoulder (segment)	n/a	global
+segment_LeftShoulder_orientation_Q2	ORNT	n/a	60	quat_z	LeftShoulder (segment)	n/a	global
+segment_LeftShoulder_orientation_Q3	ORNT	n/a	60	quat_w	LeftShoulder (segment)	n/a	global
+segment_LeftUpperArm_orientation_Q0	ORNT	n/a	60	quat_x	LeftUpperArm (segment)	n/a	global
+segment_LeftUpperArm_orientation_Q1	ORNT	n/a	60	quat_y	LeftUpperArm (segment)	n/a	global
+segment_LeftUpperArm_orientation_Q2	ORNT	n/a	60	quat_z	LeftUpperArm (segment)	n/a	global
+segment_LeftUpperArm_orientation_Q3	ORNT	n/a	60	quat_w	LeftUpperArm (segment)	n/a	global
+segment_LeftForeArm_orientation_Q0	ORNT	n/a	60	quat_x	LeftForeArm (segment)	n/a	global
+segment_LeftForeArm_orientation_Q1	ORNT	n/a	60	quat_y	LeftForeArm (segment)	n/a	global
+segment_LeftForeArm_orientation_Q2	ORNT	n/a	60	quat_z	LeftForeArm (segment)	n/a	global
+segment_LeftForeArm_orientation_Q3	ORNT	n/a	60	quat_w	LeftForeArm (segment)	n/a	global
+segment_LeftHand_orientation_Q0	ORNT	n/a	60	quat_x	LeftHand (segment)	n/a	global
+segment_LeftHand_orientation_Q1	ORNT	n/a	60	quat_y	LeftHand (segment)	n/a	global
+segment_LeftHand_orientation_Q2	ORNT	n/a	60	quat_z	LeftHand (segment)	n/a	global
+segment_LeftHand_orientation_Q3	ORNT	n/a	60	quat_w	LeftHand (segment)	n/a	global
+segment_RightUpperLeg_orientation_Q0	ORNT	n/a	60	quat_x	RightUpperLeg (segment)	n/a	global
+segment_RightUpperLeg_orientation_Q1	ORNT	n/a	60	quat_y	RightUpperLeg (segment)	n/a	global
+segment_RightUpperLeg_orientation_Q2	ORNT	n/a	60	quat_z	RightUpperLeg (segment)	n/a	global
+segment_RightUpperLeg_orientation_Q3	ORNT	n/a	60	quat_w	RightUpperLeg (segment)	n/a	global
+segment_RightLowerLeg_orientation_Q0	ORNT	n/a	60	quat_x	RightLowerLeg (segment)	n/a	global
+segment_RightLowerLeg_orientation_Q1	ORNT	n/a	60	quat_y	RightLowerLeg (segment)	n/a	global
+segment_RightLowerLeg_orientation_Q2	ORNT	n/a	60	quat_z	RightLowerLeg (segment)	n/a	global
+segment_RightLowerLeg_orientation_Q3	ORNT	n/a	60	quat_w	RightLowerLeg (segment)	n/a	global
+segment_RightFoot_orientation_Q0	ORNT	n/a	60	quat_x	RightFoot (segment)	n/a	global
+segment_RightFoot_orientation_Q1	ORNT	n/a	60	quat_y	RightFoot (segment)	n/a	global
+segment_RightFoot_orientation_Q2	ORNT	n/a	60	quat_z	RightFoot (segment)	n/a	global
+segment_RightFoot_orientation_Q3	ORNT	n/a	60	quat_w	RightFoot (segment)	n/a	global
+segment_RightToe_orientation_Q0	ORNT	n/a	60	quat_x	RightToe (segment)	n/a	global
+segment_RightToe_orientation_Q1	ORNT	n/a	60	quat_y	RightToe (segment)	n/a	global
+segment_RightToe_orientation_Q2	ORNT	n/a	60	quat_z	RightToe (segment)	n/a	global
+segment_RightToe_orientation_Q3	ORNT	n/a	60	quat_w	RightToe (segment)	n/a	global
+segment_LeftUpperLeg_orientation_Q0	ORNT	n/a	60	quat_x	LeftUpperLeg (segment)	n/a	global
+segment_LeftUpperLeg_orientation_Q1	ORNT	n/a	60	quat_y	LeftUpperLeg (segment)	n/a	global
+segment_LeftUpperLeg_orientation_Q2	ORNT	n/a	60	quat_z	LeftUpperLeg (segment)	n/a	global
+segment_LeftUpperLeg_orientation_Q3	ORNT	n/a	60	quat_w	LeftUpperLeg (segment)	n/a	global
+segment_LeftLowerLeg_orientation_Q0	ORNT	n/a	60	quat_x	LeftLowerLeg (segment)	n/a	global
+segment_LeftLowerLeg_orientation_Q1	ORNT	n/a	60	quat_y	LeftLowerLeg (segment)	n/a	global
+segment_LeftLowerLeg_orientation_Q2	ORNT	n/a	60	quat_z	LeftLowerLeg (segment)	n/a	global
+segment_LeftLowerLeg_orientation_Q3	ORNT	n/a	60	quat_w	LeftLowerLeg (segment)	n/a	global
+segment_LeftFoot_orientation_Q0	ORNT	n/a	60	quat_x	LeftFoot (segment)	n/a	global
+segment_LeftFoot_orientation_Q1	ORNT	n/a	60	quat_y	LeftFoot (segment)	n/a	global
+segment_LeftFoot_orientation_Q2	ORNT	n/a	60	quat_z	LeftFoot (segment)	n/a	global
+segment_LeftFoot_orientation_Q3	ORNT	n/a	60	quat_w	LeftFoot (segment)	n/a	global
+segment_LeftToe_orientation_Q0	ORNT	n/a	60	quat_x	LeftToe (segment)	n/a	global
+segment_LeftToe_orientation_Q1	ORNT	n/a	60	quat_y	LeftToe (segment)	n/a	global
+segment_LeftToe_orientation_Q2	ORNT	n/a	60	quat_z	LeftToe (segment)	n/a	global
+segment_LeftToe_orientation_Q3	ORNT	n/a	60	quat_w	LeftToe (segment)	n/a	global
+segment_Pelvis_position_X	POS	m	60	x	Pelvis (segment)	n/a	global
+segment_Pelvis_position_Y	POS	m	60	y	Pelvis (segment)	n/a	global
+segment_Pelvis_position_Z	POS	m	60	z	Pelvis (segment)	n/a	global
+segment_L5_position_X	POS	m	60	x	L5 (segment)	n/a	global
+segment_L5_position_Y	POS	m	60	y	L5 (segment)	n/a	global
+segment_L5_position_Z	POS	m	60	z	L5 (segment)	n/a	global
+segment_L3_position_X	POS	m	60	x	L3 (segment)	n/a	global
+segment_L3_position_Y	POS	m	60	y	L3 (segment)	n/a	global
+segment_L3_position_Z	POS	m	60	z	L3 (segment)	n/a	global
+segment_T12_position_X	POS	m	60	x	T12 (segment)	n/a	global
+segment_T12_position_Y	POS	m	60	y	T12 (segment)	n/a	global
+segment_T12_position_Z	POS	m	60	z	T12 (segment)	n/a	global
+segment_T8_position_X	POS	m	60	x	T8 (segment)	n/a	global
+segment_T8_position_Y	POS	m	60	y	T8 (segment)	n/a	global
+segment_T8_position_Z	POS	m	60	z	T8 (segment)	n/a	global
+segment_Neck_position_X	POS	m	60	x	Neck (segment)	n/a	global
+segment_Neck_position_Y	POS	m	60	y	Neck (segment)	n/a	global
+segment_Neck_position_Z	POS	m	60	z	Neck (segment)	n/a	global
+segment_Head_position_X	POS	m	60	x	Head (segment)	n/a	global
+segment_Head_position_Y	POS	m	60	y	Head (segment)	n/a	global
+segment_Head_position_Z	POS	m	60	z	Head (segment)	n/a	global
+segment_RightShoulder_position_X	POS	m	60	x	RightShoulder (segment)	n/a	global
+segment_RightShoulder_position_Y	POS	m	60	y	RightShoulder (segment)	n/a	global
+segment_RightShoulder_position_Z	POS	m	60	z	RightShoulder (segment)	n/a	global
+segment_RightUpperArm_position_X	POS	m	60	x	RightUpperArm (segment)	n/a	global
+segment_RightUpperArm_position_Y	POS	m	60	y	RightUpperArm (segment)	n/a	global
+segment_RightUpperArm_position_Z	POS	m	60	z	RightUpperArm (segment)	n/a	global
+segment_RightForeArm_position_X	POS	m	60	x	RightForeArm (segment)	n/a	global
+segment_RightForeArm_position_Y	POS	m	60	y	RightForeArm (segment)	n/a	global
+segment_RightForeArm_position_Z	POS	m	60	z	RightForeArm (segment)	n/a	global
+segment_RightHand_position_X	POS	m	60	x	RightHand (segment)	n/a	global
+segment_RightHand_position_Y	POS	m	60	y	RightHand (segment)	n/a	global
+segment_RightHand_position_Z	POS	m	60	z	RightHand (segment)	n/a	global
+segment_LeftShoulder_position_X	POS	m	60	x	LeftShoulder (segment)	n/a	global
+segment_LeftShoulder_position_Y	POS	m	60	y	LeftShoulder (segment)	n/a	global
+segment_LeftShoulder_position_Z	POS	m	60	z	LeftShoulder (segment)	n/a	global
+segment_LeftUpperArm_position_X	POS	m	60	x	LeftUpperArm (segment)	n/a	global
+segment_LeftUpperArm_position_Y	POS	m	60	y	LeftUpperArm (segment)	n/a	global
+segment_LeftUpperArm_position_Z	POS	m	60	z	LeftUpperArm (segment)	n/a	global
+segment_LeftForeArm_position_X	POS	m	60	x	LeftForeArm (segment)	n/a	global
+segment_LeftForeArm_position_Y	POS	m	60	y	LeftForeArm (segment)	n/a	global
+segment_LeftForeArm_position_Z	POS	m	60	z	LeftForeArm (segment)	n/a	global
+segment_LeftHand_position_X	POS	m	60	x	LeftHand (segment)	n/a	global
+segment_LeftHand_position_Y	POS	m	60	y	LeftHand (segment)	n/a	global
+segment_LeftHand_position_Z	POS	m	60	z	LeftHand (segment)	n/a	global
+segment_RightUpperLeg_position_X	POS	m	60	x	RightUpperLeg (segment)	n/a	global
+segment_RightUpperLeg_position_Y	POS	m	60	y	RightUpperLeg (segment)	n/a	global
+segment_RightUpperLeg_position_Z	POS	m	60	z	RightUpperLeg (segment)	n/a	global
+segment_RightLowerLeg_position_X	POS	m	60	x	RightLowerLeg (segment)	n/a	global
+segment_RightLowerLeg_position_Y	POS	m	60	y	RightLowerLeg (segment)	n/a	global
+segment_RightLowerLeg_position_Z	POS	m	60	z	RightLowerLeg (segment)	n/a	global
+segment_RightFoot_position_X	POS	m	60	x	RightFoot (segment)	n/a	global
+segment_RightFoot_position_Y	POS	m	60	y	RightFoot (segment)	n/a	global
+segment_RightFoot_position_Z	POS	m	60	z	RightFoot (segment)	n/a	global
+segment_RightToe_position_X	POS	m	60	x	RightToe (segment)	n/a	global
+segment_RightToe_position_Y	POS	m	60	y	RightToe (segment)	n/a	global
+segment_RightToe_position_Z	POS	m	60	z	RightToe (segment)	n/a	global
+segment_LeftUpperLeg_position_X	POS	m	60	x	LeftUpperLeg (segment)	n/a	global
+segment_LeftUpperLeg_position_Y	POS	m	60	y	LeftUpperLeg (segment)	n/a	global
+segment_LeftUpperLeg_position_Z	POS	m	60	z	LeftUpperLeg (segment)	n/a	global
+segment_LeftLowerLeg_position_X	POS	m	60	x	LeftLowerLeg (segment)	n/a	global
+segment_LeftLowerLeg_position_Y	POS	m	60	y	LeftLowerLeg (segment)	n/a	global
+segment_LeftLowerLeg_position_Z	POS	m	60	z	LeftLowerLeg (segment)	n/a	global
+segment_LeftFoot_position_X	POS	m	60	x	LeftFoot (segment)	n/a	global
+segment_LeftFoot_position_Y	POS	m	60	y	LeftFoot (segment)	n/a	global
+segment_LeftFoot_position_Z	POS	m	60	z	LeftFoot (segment)	n/a	global
+segment_LeftToe_position_X	POS	m	60	x	LeftToe (segment)	n/a	global
+segment_LeftToe_position_Y	POS	m	60	y	LeftToe (segment)	n/a	global
+segment_LeftToe_position_Z	POS	m	60	z	LeftToe (segment)	n/a	global
+segment_Pelvis_velocity_X	VEL	n/a	60	x	Pelvis (segment)	n/a	global
+segment_Pelvis_velocity_Y	VEL	n/a	60	y	Pelvis (segment)	n/a	global
+segment_Pelvis_velocity_Z	VEL	n/a	60	z	Pelvis (segment)	n/a	global
+segment_L5_velocity_X	VEL	n/a	60	x	L5 (segment)	n/a	global
+segment_L5_velocity_Y	VEL	n/a	60	y	L5 (segment)	n/a	global
+segment_L5_velocity_Z	VEL	n/a	60	z	L5 (segment)	n/a	global
+segment_L3_velocity_X	VEL	n/a	60	x	L3 (segment)	n/a	global
+segment_L3_velocity_Y	VEL	n/a	60	y	L3 (segment)	n/a	global
+segment_L3_velocity_Z	VEL	n/a	60	z	L3 (segment)	n/a	global
+segment_T12_velocity_X	VEL	n/a	60	x	T12 (segment)	n/a	global
+segment_T12_velocity_Y	VEL	n/a	60	y	T12 (segment)	n/a	global
+segment_T12_velocity_Z	VEL	n/a	60	z	T12 (segment)	n/a	global
+segment_T8_velocity_X	VEL	n/a	60	x	T8 (segment)	n/a	global
+segment_T8_velocity_Y	VEL	n/a	60	y	T8 (segment)	n/a	global
+segment_T8_velocity_Z	VEL	n/a	60	z	T8 (segment)	n/a	global
+segment_Neck_velocity_X	VEL	n/a	60	x	Neck (segment)	n/a	global
+segment_Neck_velocity_Y	VEL	n/a	60	y	Neck (segment)	n/a	global
+segment_Neck_velocity_Z	VEL	n/a	60	z	Neck (segment)	n/a	global
+segment_Head_velocity_X	VEL	n/a	60	x	Head (segment)	n/a	global
+segment_Head_velocity_Y	VEL	n/a	60	y	Head (segment)	n/a	global
+segment_Head_velocity_Z	VEL	n/a	60	z	Head (segment)	n/a	global
+segment_RightShoulder_velocity_X	VEL	n/a	60	x	RightShoulder (segment)	n/a	global
+segment_RightShoulder_velocity_Y	VEL	n/a	60	y	RightShoulder (segment)	n/a	global
+segment_RightShoulder_velocity_Z	VEL	n/a	60	z	RightShoulder (segment)	n/a	global
+segment_RightUpperArm_velocity_X	VEL	n/a	60	x	RightUpperArm (segment)	n/a	global
+segment_RightUpperArm_velocity_Y	VEL	n/a	60	y	RightUpperArm (segment)	n/a	global
+segment_RightUpperArm_velocity_Z	VEL	n/a	60	z	RightUpperArm (segment)	n/a	global
+segment_RightForeArm_velocity_X	VEL	n/a	60	x	RightForeArm (segment)	n/a	global
+segment_RightForeArm_velocity_Y	VEL	n/a	60	y	RightForeArm (segment)	n/a	global
+segment_RightForeArm_velocity_Z	VEL	n/a	60	z	RightForeArm (segment)	n/a	global
+segment_RightHand_velocity_X	VEL	n/a	60	x	RightHand (segment)	n/a	global
+segment_RightHand_velocity_Y	VEL	n/a	60	y	RightHand (segment)	n/a	global
+segment_RightHand_velocity_Z	VEL	n/a	60	z	RightHand (segment)	n/a	global
+segment_LeftShoulder_velocity_X	VEL	n/a	60	x	LeftShoulder (segment)	n/a	global
+segment_LeftShoulder_velocity_Y	VEL	n/a	60	y	LeftShoulder (segment)	n/a	global
+segment_LeftShoulder_velocity_Z	VEL	n/a	60	z	LeftShoulder (segment)	n/a	global
+segment_LeftUpperArm_velocity_X	VEL	n/a	60	x	LeftUpperArm (segment)	n/a	global
+segment_LeftUpperArm_velocity_Y	VEL	n/a	60	y	LeftUpperArm (segment)	n/a	global
+segment_LeftUpperArm_velocity_Z	VEL	n/a	60	z	LeftUpperArm (segment)	n/a	global
+segment_LeftForeArm_velocity_X	VEL	n/a	60	x	LeftForeArm (segment)	n/a	global
+segment_LeftForeArm_velocity_Y	VEL	n/a	60	y	LeftForeArm (segment)	n/a	global
+segment_LeftForeArm_velocity_Z	VEL	n/a	60	z	LeftForeArm (segment)	n/a	global
+segment_LeftHand_velocity_X	VEL	n/a	60	x	LeftHand (segment)	n/a	global
+segment_LeftHand_velocity_Y	VEL	n/a	60	y	LeftHand (segment)	n/a	global
+segment_LeftHand_velocity_Z	VEL	n/a	60	z	LeftHand (segment)	n/a	global
+segment_RightUpperLeg_velocity_X	VEL	n/a	60	x	RightUpperLeg (segment)	n/a	global
+segment_RightUpperLeg_velocity_Y	VEL	n/a	60	y	RightUpperLeg (segment)	n/a	global
+segment_RightUpperLeg_velocity_Z	VEL	n/a	60	z	RightUpperLeg (segment)	n/a	global
+segment_RightLowerLeg_velocity_X	VEL	n/a	60	x	RightLowerLeg (segment)	n/a	global
+segment_RightLowerLeg_velocity_Y	VEL	n/a	60	y	RightLowerLeg (segment)	n/a	global
+segment_RightLowerLeg_velocity_Z	VEL	n/a	60	z	RightLowerLeg (segment)	n/a	global
+segment_RightFoot_velocity_X	VEL	n/a	60	x	RightFoot (segment)	n/a	global
+segment_RightFoot_velocity_Y	VEL	n/a	60	y	RightFoot (segment)	n/a	global
+segment_RightFoot_velocity_Z	VEL	n/a	60	z	RightFoot (segment)	n/a	global
+segment_RightToe_velocity_X	VEL	n/a	60	x	RightToe (segment)	n/a	global
+segment_RightToe_velocity_Y	VEL	n/a	60	y	RightToe (segment)	n/a	global
+segment_RightToe_velocity_Z	VEL	n/a	60	z	RightToe (segment)	n/a	global
+segment_LeftUpperLeg_velocity_X	VEL	n/a	60	x	LeftUpperLeg (segment)	n/a	global
+segment_LeftUpperLeg_velocity_Y	VEL	n/a	60	y	LeftUpperLeg (segment)	n/a	global
+segment_LeftUpperLeg_velocity_Z	VEL	n/a	60	z	LeftUpperLeg (segment)	n/a	global
+segment_LeftLowerLeg_velocity_X	VEL	n/a	60	x	LeftLowerLeg (segment)	n/a	global
+segment_LeftLowerLeg_velocity_Y	VEL	n/a	60	y	LeftLowerLeg (segment)	n/a	global
+segment_LeftLowerLeg_velocity_Z	VEL	n/a	60	z	LeftLowerLeg (segment)	n/a	global
+segment_LeftFoot_velocity_X	VEL	n/a	60	x	LeftFoot (segment)	n/a	global
+segment_LeftFoot_velocity_Y	VEL	n/a	60	y	LeftFoot (segment)	n/a	global
+segment_LeftFoot_velocity_Z	VEL	n/a	60	z	LeftFoot (segment)	n/a	global
+segment_LeftToe_velocity_X	VEL	n/a	60	x	LeftToe (segment)	n/a	global
+segment_LeftToe_velocity_Y	VEL	n/a	60	y	LeftToe (segment)	n/a	global
+segment_LeftToe_velocity_Z	VEL	n/a	60	z	LeftToe (segment)	n/a	global
+segment_Pelvis_acceleration_X	ACCEL	n/a	60	x	Pelvis (segment)	n/a	global
+segment_Pelvis_acceleration_Y	ACCEL	n/a	60	y	Pelvis (segment)	n/a	global
+segment_Pelvis_acceleration_Z	ACCEL	n/a	60	z	Pelvis (segment)	n/a	global
+segment_L5_acceleration_X	ACCEL	n/a	60	x	L5 (segment)	n/a	global
+segment_L5_acceleration_Y	ACCEL	n/a	60	y	L5 (segment)	n/a	global
+segment_L5_acceleration_Z	ACCEL	n/a	60	z	L5 (segment)	n/a	global
+segment_L3_acceleration_X	ACCEL	n/a	60	x	L3 (segment)	n/a	global
+segment_L3_acceleration_Y	ACCEL	n/a	60	y	L3 (segment)	n/a	global
+segment_L3_acceleration_Z	ACCEL	n/a	60	z	L3 (segment)	n/a	global
+segment_T12_acceleration_X	ACCEL	n/a	60	x	T12 (segment)	n/a	global
+segment_T12_acceleration_Y	ACCEL	n/a	60	y	T12 (segment)	n/a	global
+segment_T12_acceleration_Z	ACCEL	n/a	60	z	T12 (segment)	n/a	global
+segment_T8_acceleration_X	ACCEL	n/a	60	x	T8 (segment)	n/a	global
+segment_T8_acceleration_Y	ACCEL	n/a	60	y	T8 (segment)	n/a	global
+segment_T8_acceleration_Z	ACCEL	n/a	60	z	T8 (segment)	n/a	global
+segment_Neck_acceleration_X	ACCEL	n/a	60	x	Neck (segment)	n/a	global
+segment_Neck_acceleration_Y	ACCEL	n/a	60	y	Neck (segment)	n/a	global
+segment_Neck_acceleration_Z	ACCEL	n/a	60	z	Neck (segment)	n/a	global
+segment_Head_acceleration_X	ACCEL	n/a	60	x	Head (segment)	n/a	global
+segment_Head_acceleration_Y	ACCEL	n/a	60	y	Head (segment)	n/a	global
+segment_Head_acceleration_Z	ACCEL	n/a	60	z	Head (segment)	n/a	global
+segment_RightShoulder_acceleration_X	ACCEL	n/a	60	x	RightShoulder (segment)	n/a	global
+segment_RightShoulder_acceleration_Y	ACCEL	n/a	60	y	RightShoulder (segment)	n/a	global
+segment_RightShoulder_acceleration_Z	ACCEL	n/a	60	z	RightShoulder (segment)	n/a	global
+segment_RightUpperArm_acceleration_X	ACCEL	n/a	60	x	RightUpperArm (segment)	n/a	global
+segment_RightUpperArm_acceleration_Y	ACCEL	n/a	60	y	RightUpperArm (segment)	n/a	global
+segment_RightUpperArm_acceleration_Z	ACCEL	n/a	60	z	RightUpperArm (segment)	n/a	global
+segment_RightForeArm_acceleration_X	ACCEL	n/a	60	x	RightForeArm (segment)	n/a	global
+segment_RightForeArm_acceleration_Y	ACCEL	n/a	60	y	RightForeArm (segment)	n/a	global
+segment_RightForeArm_acceleration_Z	ACCEL	n/a	60	z	RightForeArm (segment)	n/a	global
+segment_RightHand_acceleration_X	ACCEL	n/a	60	x	RightHand (segment)	n/a	global
+segment_RightHand_acceleration_Y	ACCEL	n/a	60	y	RightHand (segment)	n/a	global
+segment_RightHand_acceleration_Z	ACCEL	n/a	60	z	RightHand (segment)	n/a	global
+segment_LeftShoulder_acceleration_X	ACCEL	n/a	60	x	LeftShoulder (segment)	n/a	global
+segment_LeftShoulder_acceleration_Y	ACCEL	n/a	60	y	LeftShoulder (segment)	n/a	global
+segment_LeftShoulder_acceleration_Z	ACCEL	n/a	60	z	LeftShoulder (segment)	n/a	global
+segment_LeftUpperArm_acceleration_X	ACCEL	n/a	60	x	LeftUpperArm (segment)	n/a	global
+segment_LeftUpperArm_acceleration_Y	ACCEL	n/a	60	y	LeftUpperArm (segment)	n/a	global
+segment_LeftUpperArm_acceleration_Z	ACCEL	n/a	60	z	LeftUpperArm (segment)	n/a	global
+segment_LeftForeArm_acceleration_X	ACCEL	n/a	60	x	LeftForeArm (segment)	n/a	global
+segment_LeftForeArm_acceleration_Y	ACCEL	n/a	60	y	LeftForeArm (segment)	n/a	global
+segment_LeftForeArm_acceleration_Z	ACCEL	n/a	60	z	LeftForeArm (segment)	n/a	global
+segment_LeftHand_acceleration_X	ACCEL	n/a	60	x	LeftHand (segment)	n/a	global
+segment_LeftHand_acceleration_Y	ACCEL	n/a	60	y	LeftHand (segment)	n/a	global
+segment_LeftHand_acceleration_Z	ACCEL	n/a	60	z	LeftHand (segment)	n/a	global
+segment_RightUpperLeg_acceleration_X	ACCEL	n/a	60	x	RightUpperLeg (segment)	n/a	global
+segment_RightUpperLeg_acceleration_Y	ACCEL	n/a	60	y	RightUpperLeg (segment)	n/a	global
+segment_RightUpperLeg_acceleration_Z	ACCEL	n/a	60	z	RightUpperLeg (segment)	n/a	global
+segment_RightLowerLeg_acceleration_X	ACCEL	n/a	60	x	RightLowerLeg (segment)	n/a	global
+segment_RightLowerLeg_acceleration_Y	ACCEL	n/a	60	y	RightLowerLeg (segment)	n/a	global
+segment_RightLowerLeg_acceleration_Z	ACCEL	n/a	60	z	RightLowerLeg (segment)	n/a	global
+segment_RightFoot_acceleration_X	ACCEL	n/a	60	x	RightFoot (segment)	n/a	global
+segment_RightFoot_acceleration_Y	ACCEL	n/a	60	y	RightFoot (segment)	n/a	global
+segment_RightFoot_acceleration_Z	ACCEL	n/a	60	z	RightFoot (segment)	n/a	global
+segment_RightToe_acceleration_X	ACCEL	n/a	60	x	RightToe (segment)	n/a	global
+segment_RightToe_acceleration_Y	ACCEL	n/a	60	y	RightToe (segment)	n/a	global
+segment_RightToe_acceleration_Z	ACCEL	n/a	60	z	RightToe (segment)	n/a	global
+segment_LeftUpperLeg_acceleration_X	ACCEL	n/a	60	x	LeftUpperLeg (segment)	n/a	global
+segment_LeftUpperLeg_acceleration_Y	ACCEL	n/a	60	y	LeftUpperLeg (segment)	n/a	global
+segment_LeftUpperLeg_acceleration_Z	ACCEL	n/a	60	z	LeftUpperLeg (segment)	n/a	global
+segment_LeftLowerLeg_acceleration_X	ACCEL	n/a	60	x	LeftLowerLeg (segment)	n/a	global
+segment_LeftLowerLeg_acceleration_Y	ACCEL	n/a	60	y	LeftLowerLeg (segment)	n/a	global
+segment_LeftLowerLeg_acceleration_Z	ACCEL	n/a	60	z	LeftLowerLeg (segment)	n/a	global
+segment_LeftFoot_acceleration_X	ACCEL	n/a	60	x	LeftFoot (segment)	n/a	global
+segment_LeftFoot_acceleration_Y	ACCEL	n/a	60	y	LeftFoot (segment)	n/a	global
+segment_LeftFoot_acceleration_Z	ACCEL	n/a	60	z	LeftFoot (segment)	n/a	global
+segment_LeftToe_acceleration_X	ACCEL	n/a	60	x	LeftToe (segment)	n/a	global
+segment_LeftToe_acceleration_Y	ACCEL	n/a	60	y	LeftToe (segment)	n/a	global
+segment_LeftToe_acceleration_Z	ACCEL	n/a	60	z	LeftToe (segment)	n/a	global
+segment_Pelvis_angularVelocity_X	GYRO	n/a	60	x	Pelvis (segment)	n/a	global
+segment_Pelvis_angularVelocity_Y	GYRO	n/a	60	y	Pelvis (segment)	n/a	global
+segment_Pelvis_angularVelocity_Z	GYRO	n/a	60	z	Pelvis (segment)	n/a	global
+segment_L5_angularVelocity_X	GYRO	n/a	60	x	L5 (segment)	n/a	global
+segment_L5_angularVelocity_Y	GYRO	n/a	60	y	L5 (segment)	n/a	global
+segment_L5_angularVelocity_Z	GYRO	n/a	60	z	L5 (segment)	n/a	global
+segment_L3_angularVelocity_X	GYRO	n/a	60	x	L3 (segment)	n/a	global
+segment_L3_angularVelocity_Y	GYRO	n/a	60	y	L3 (segment)	n/a	global
+segment_L3_angularVelocity_Z	GYRO	n/a	60	z	L3 (segment)	n/a	global
+segment_T12_angularVelocity_X	GYRO	n/a	60	x	T12 (segment)	n/a	global
+segment_T12_angularVelocity_Y	GYRO	n/a	60	y	T12 (segment)	n/a	global
+segment_T12_angularVelocity_Z	GYRO	n/a	60	z	T12 (segment)	n/a	global
+segment_T8_angularVelocity_X	GYRO	n/a	60	x	T8 (segment)	n/a	global
+segment_T8_angularVelocity_Y	GYRO	n/a	60	y	T8 (segment)	n/a	global
+segment_T8_angularVelocity_Z	GYRO	n/a	60	z	T8 (segment)	n/a	global
+segment_Neck_angularVelocity_X	GYRO	n/a	60	x	Neck (segment)	n/a	global
+segment_Neck_angularVelocity_Y	GYRO	n/a	60	y	Neck (segment)	n/a	global
+segment_Neck_angularVelocity_Z	GYRO	n/a	60	z	Neck (segment)	n/a	global
+segment_Head_angularVelocity_X	GYRO	n/a	60	x	Head (segment)	n/a	global
+segment_Head_angularVelocity_Y	GYRO	n/a	60	y	Head (segment)	n/a	global
+segment_Head_angularVelocity_Z	GYRO	n/a	60	z	Head (segment)	n/a	global
+segment_RightShoulder_angularVelocity_X	GYRO	n/a	60	x	RightShoulder (segment)	n/a	global
+segment_RightShoulder_angularVelocity_Y	GYRO	n/a	60	y	RightShoulder (segment)	n/a	global
+segment_RightShoulder_angularVelocity_Z	GYRO	n/a	60	z	RightShoulder (segment)	n/a	global
+segment_RightUpperArm_angularVelocity_X	GYRO	n/a	60	x	RightUpperArm (segment)	n/a	global
+segment_RightUpperArm_angularVelocity_Y	GYRO	n/a	60	y	RightUpperArm (segment)	n/a	global
+segment_RightUpperArm_angularVelocity_Z	GYRO	n/a	60	z	RightUpperArm (segment)	n/a	global
+segment_RightForeArm_angularVelocity_X	GYRO	n/a	60	x	RightForeArm (segment)	n/a	global
+segment_RightForeArm_angularVelocity_Y	GYRO	n/a	60	y	RightForeArm (segment)	n/a	global
+segment_RightForeArm_angularVelocity_Z	GYRO	n/a	60	z	RightForeArm (segment)	n/a	global
+segment_RightHand_angularVelocity_X	GYRO	n/a	60	x	RightHand (segment)	n/a	global
+segment_RightHand_angularVelocity_Y	GYRO	n/a	60	y	RightHand (segment)	n/a	global
+segment_RightHand_angularVelocity_Z	GYRO	n/a	60	z	RightHand (segment)	n/a	global
+segment_LeftShoulder_angularVelocity_X	GYRO	n/a	60	x	LeftShoulder (segment)	n/a	global
+segment_LeftShoulder_angularVelocity_Y	GYRO	n/a	60	y	LeftShoulder (segment)	n/a	global
+segment_LeftShoulder_angularVelocity_Z	GYRO	n/a	60	z	LeftShoulder (segment)	n/a	global
+segment_LeftUpperArm_angularVelocity_X	GYRO	n/a	60	x	LeftUpperArm (segment)	n/a	global
+segment_LeftUpperArm_angularVelocity_Y	GYRO	n/a	60	y	LeftUpperArm (segment)	n/a	global
+segment_LeftUpperArm_angularVelocity_Z	GYRO	n/a	60	z	LeftUpperArm (segment)	n/a	global
+segment_LeftForeArm_angularVelocity_X	GYRO	n/a	60	x	LeftForeArm (segment)	n/a	global
+segment_LeftForeArm_angularVelocity_Y	GYRO	n/a	60	y	LeftForeArm (segment)	n/a	global
+segment_LeftForeArm_angularVelocity_Z	GYRO	n/a	60	z	LeftForeArm (segment)	n/a	global
+segment_LeftHand_angularVelocity_X	GYRO	n/a	60	x	LeftHand (segment)	n/a	global
+segment_LeftHand_angularVelocity_Y	GYRO	n/a	60	y	LeftHand (segment)	n/a	global
+segment_LeftHand_angularVelocity_Z	GYRO	n/a	60	z	LeftHand (segment)	n/a	global
+segment_RightUpperLeg_angularVelocity_X	GYRO	n/a	60	x	RightUpperLeg (segment)	n/a	global
+segment_RightUpperLeg_angularVelocity_Y	GYRO	n/a	60	y	RightUpperLeg (segment)	n/a	global
+segment_RightUpperLeg_angularVelocity_Z	GYRO	n/a	60	z	RightUpperLeg (segment)	n/a	global
+segment_RightLowerLeg_angularVelocity_X	GYRO	n/a	60	x	RightLowerLeg (segment)	n/a	global
+segment_RightLowerLeg_angularVelocity_Y	GYRO	n/a	60	y	RightLowerLeg (segment)	n/a	global
+segment_RightLowerLeg_angularVelocity_Z	GYRO	n/a	60	z	RightLowerLeg (segment)	n/a	global
+segment_RightFoot_angularVelocity_X	GYRO	n/a	60	x	RightFoot (segment)	n/a	global
+segment_RightFoot_angularVelocity_Y	GYRO	n/a	60	y	RightFoot (segment)	n/a	global
+segment_RightFoot_angularVelocity_Z	GYRO	n/a	60	z	RightFoot (segment)	n/a	global
+segment_RightToe_angularVelocity_X	GYRO	n/a	60	x	RightToe (segment)	n/a	global
+segment_RightToe_angularVelocity_Y	GYRO	n/a	60	y	RightToe (segment)	n/a	global
+segment_RightToe_angularVelocity_Z	GYRO	n/a	60	z	RightToe (segment)	n/a	global
+segment_LeftUpperLeg_angularVelocity_X	GYRO	n/a	60	x	LeftUpperLeg (segment)	n/a	global
+segment_LeftUpperLeg_angularVelocity_Y	GYRO	n/a	60	y	LeftUpperLeg (segment)	n/a	global
+segment_LeftUpperLeg_angularVelocity_Z	GYRO	n/a	60	z	LeftUpperLeg (segment)	n/a	global
+segment_LeftLowerLeg_angularVelocity_X	GYRO	n/a	60	x	LeftLowerLeg (segment)	n/a	global
+segment_LeftLowerLeg_angularVelocity_Y	GYRO	n/a	60	y	LeftLowerLeg (segment)	n/a	global
+segment_LeftLowerLeg_angularVelocity_Z	GYRO	n/a	60	z	LeftLowerLeg (segment)	n/a	global
+segment_LeftFoot_angularVelocity_X	GYRO	n/a	60	x	LeftFoot (segment)	n/a	global
+segment_LeftFoot_angularVelocity_Y	GYRO	n/a	60	y	LeftFoot (segment)	n/a	global
+segment_LeftFoot_angularVelocity_Z	GYRO	n/a	60	z	LeftFoot (segment)	n/a	global
+segment_LeftToe_angularVelocity_X	GYRO	n/a	60	x	LeftToe (segment)	n/a	global
+segment_LeftToe_angularVelocity_Y	GYRO	n/a	60	y	LeftToe (segment)	n/a	global
+segment_LeftToe_angularVelocity_Z	GYRO	n/a	60	z	LeftToe (segment)	n/a	global
+segment_Pelvis_angularAcceleration_X	ANGACCEL	n/a	60	x	Pelvis (segment)	n/a	global
+segment_Pelvis_angularAcceleration_Y	ANGACCEL	n/a	60	y	Pelvis (segment)	n/a	global
+segment_Pelvis_angularAcceleration_Z	ANGACCEL	n/a	60	z	Pelvis (segment)	n/a	global
+segment_L5_angularAcceleration_X	ANGACCEL	n/a	60	x	L5 (segment)	n/a	global
+segment_L5_angularAcceleration_Y	ANGACCEL	n/a	60	y	L5 (segment)	n/a	global
+segment_L5_angularAcceleration_Z	ANGACCEL	n/a	60	z	L5 (segment)	n/a	global
+segment_L3_angularAcceleration_X	ANGACCEL	n/a	60	x	L3 (segment)	n/a	global
+segment_L3_angularAcceleration_Y	ANGACCEL	n/a	60	y	L3 (segment)	n/a	global
+segment_L3_angularAcceleration_Z	ANGACCEL	n/a	60	z	L3 (segment)	n/a	global
+segment_T12_angularAcceleration_X	ANGACCEL	n/a	60	x	T12 (segment)	n/a	global
+segment_T12_angularAcceleration_Y	ANGACCEL	n/a	60	y	T12 (segment)	n/a	global
+segment_T12_angularAcceleration_Z	ANGACCEL	n/a	60	z	T12 (segment)	n/a	global
+segment_T8_angularAcceleration_X	ANGACCEL	n/a	60	x	T8 (segment)	n/a	global
+segment_T8_angularAcceleration_Y	ANGACCEL	n/a	60	y	T8 (segment)	n/a	global
+segment_T8_angularAcceleration_Z	ANGACCEL	n/a	60	z	T8 (segment)	n/a	global
+segment_Neck_angularAcceleration_X	ANGACCEL	n/a	60	x	Neck (segment)	n/a	global
+segment_Neck_angularAcceleration_Y	ANGACCEL	n/a	60	y	Neck (segment)	n/a	global
+segment_Neck_angularAcceleration_Z	ANGACCEL	n/a	60	z	Neck (segment)	n/a	global
+segment_Head_angularAcceleration_X	ANGACCEL	n/a	60	x	Head (segment)	n/a	global
+segment_Head_angularAcceleration_Y	ANGACCEL	n/a	60	y	Head (segment)	n/a	global
+segment_Head_angularAcceleration_Z	ANGACCEL	n/a	60	z	Head (segment)	n/a	global
+segment_RightShoulder_angularAcceleration_X	ANGACCEL	n/a	60	x	RightShoulder (segment)	n/a	global
+segment_RightShoulder_angularAcceleration_Y	ANGACCEL	n/a	60	y	RightShoulder (segment)	n/a	global
+segment_RightShoulder_angularAcceleration_Z	ANGACCEL	n/a	60	z	RightShoulder (segment)	n/a	global
+segment_RightUpperArm_angularAcceleration_X	ANGACCEL	n/a	60	x	RightUpperArm (segment)	n/a	global
+segment_RightUpperArm_angularAcceleration_Y	ANGACCEL	n/a	60	y	RightUpperArm (segment)	n/a	global
+segment_RightUpperArm_angularAcceleration_Z	ANGACCEL	n/a	60	z	RightUpperArm (segment)	n/a	global
+segment_RightForeArm_angularAcceleration_X	ANGACCEL	n/a	60	x	RightForeArm (segment)	n/a	global
+segment_RightForeArm_angularAcceleration_Y	ANGACCEL	n/a	60	y	RightForeArm (segment)	n/a	global
+segment_RightForeArm_angularAcceleration_Z	ANGACCEL	n/a	60	z	RightForeArm (segment)	n/a	global
+segment_RightHand_angularAcceleration_X	ANGACCEL	n/a	60	x	RightHand (segment)	n/a	global
+segment_RightHand_angularAcceleration_Y	ANGACCEL	n/a	60	y	RightHand (segment)	n/a	global
+segment_RightHand_angularAcceleration_Z	ANGACCEL	n/a	60	z	RightHand (segment)	n/a	global
+segment_LeftShoulder_angularAcceleration_X	ANGACCEL	n/a	60	x	LeftShoulder (segment)	n/a	global
+segment_LeftShoulder_angularAcceleration_Y	ANGACCEL	n/a	60	y	LeftShoulder (segment)	n/a	global
+segment_LeftShoulder_angularAcceleration_Z	ANGACCEL	n/a	60	z	LeftShoulder (segment)	n/a	global
+segment_LeftUpperArm_angularAcceleration_X	ANGACCEL	n/a	60	x	LeftUpperArm (segment)	n/a	global
+segment_LeftUpperArm_angularAcceleration_Y	ANGACCEL	n/a	60	y	LeftUpperArm (segment)	n/a	global
+segment_LeftUpperArm_angularAcceleration_Z	ANGACCEL	n/a	60	z	LeftUpperArm (segment)	n/a	global
+segment_LeftForeArm_angularAcceleration_X	ANGACCEL	n/a	60	x	LeftForeArm (segment)	n/a	global
+segment_LeftForeArm_angularAcceleration_Y	ANGACCEL	n/a	60	y	LeftForeArm (segment)	n/a	global
+segment_LeftForeArm_angularAcceleration_Z	ANGACCEL	n/a	60	z	LeftForeArm (segment)	n/a	global
+segment_LeftHand_angularAcceleration_X	ANGACCEL	n/a	60	x	LeftHand (segment)	n/a	global
+segment_LeftHand_angularAcceleration_Y	ANGACCEL	n/a	60	y	LeftHand (segment)	n/a	global
+segment_LeftHand_angularAcceleration_Z	ANGACCEL	n/a	60	z	LeftHand (segment)	n/a	global
+segment_RightUpperLeg_angularAcceleration_X	ANGACCEL	n/a	60	x	RightUpperLeg (segment)	n/a	global
+segment_RightUpperLeg_angularAcceleration_Y	ANGACCEL	n/a	60	y	RightUpperLeg (segment)	n/a	global
+segment_RightUpperLeg_angularAcceleration_Z	ANGACCEL	n/a	60	z	RightUpperLeg (segment)	n/a	global
+segment_RightLowerLeg_angularAcceleration_X	ANGACCEL	n/a	60	x	RightLowerLeg (segment)	n/a	global
+segment_RightLowerLeg_angularAcceleration_Y	ANGACCEL	n/a	60	y	RightLowerLeg (segment)	n/a	global
+segment_RightLowerLeg_angularAcceleration_Z	ANGACCEL	n/a	60	z	RightLowerLeg (segment)	n/a	global
+segment_RightFoot_angularAcceleration_X	ANGACCEL	n/a	60	x	RightFoot (segment)	n/a	global
+segment_RightFoot_angularAcceleration_Y	ANGACCEL	n/a	60	y	RightFoot (segment)	n/a	global
+segment_RightFoot_angularAcceleration_Z	ANGACCEL	n/a	60	z	RightFoot (segment)	n/a	global
+segment_RightToe_angularAcceleration_X	ANGACCEL	n/a	60	x	RightToe (segment)	n/a	global
+segment_RightToe_angularAcceleration_Y	ANGACCEL	n/a	60	y	RightToe (segment)	n/a	global
+segment_RightToe_angularAcceleration_Z	ANGACCEL	n/a	60	z	RightToe (segment)	n/a	global
+segment_LeftUpperLeg_angularAcceleration_X	ANGACCEL	n/a	60	x	LeftUpperLeg (segment)	n/a	global
+segment_LeftUpperLeg_angularAcceleration_Y	ANGACCEL	n/a	60	y	LeftUpperLeg (segment)	n/a	global
+segment_LeftUpperLeg_angularAcceleration_Z	ANGACCEL	n/a	60	z	LeftUpperLeg (segment)	n/a	global
+segment_LeftLowerLeg_angularAcceleration_X	ANGACCEL	n/a	60	x	LeftLowerLeg (segment)	n/a	global
+segment_LeftLowerLeg_angularAcceleration_Y	ANGACCEL	n/a	60	y	LeftLowerLeg (segment)	n/a	global
+segment_LeftLowerLeg_angularAcceleration_Z	ANGACCEL	n/a	60	z	LeftLowerLeg (segment)	n/a	global
+segment_LeftFoot_angularAcceleration_X	ANGACCEL	n/a	60	x	LeftFoot (segment)	n/a	global
+segment_LeftFoot_angularAcceleration_Y	ANGACCEL	n/a	60	y	LeftFoot (segment)	n/a	global
+segment_LeftFoot_angularAcceleration_Z	ANGACCEL	n/a	60	z	LeftFoot (segment)	n/a	global
+segment_LeftToe_angularAcceleration_X	ANGACCEL	n/a	60	x	LeftToe (segment)	n/a	global
+segment_LeftToe_angularAcceleration_Y	ANGACCEL	n/a	60	y	LeftToe (segment)	n/a	global
+segment_LeftToe_angularAcceleration_Z	ANGACCEL	n/a	60	z	LeftToe (segment)	n/a	global
+footcontact_LeftFoot_Heel	MISC	n/a	60	n/a	LeftFoot_Heel	n/a	n/a
+footcontact_LeftFoot_Toe	MISC	n/a	60	n/a	LeftFoot_Toe	n/a	n/a
+footcontact_RightFoot_Heel	MISC	n/a	60	n/a	RightFoot_Heel	n/a	n/a
+footcontact_RightFoot_Toe	MISC	n/a	60	n/a	RightFoot_Toe	n/a	n/a
+sensor_Pelvis_sensorFreeAcceleration_X	ACCEL	n/a	60	x	Pelvis (sensor)	Flat on the sacrum	global
+sensor_Pelvis_sensorFreeAcceleration_Y	ACCEL	n/a	60	y	Pelvis (sensor)	Flat on the sacrum	global
+sensor_Pelvis_sensorFreeAcceleration_Z	ACCEL	n/a	60	z	Pelvis (sensor)	Flat on the sacrum	global
+sensor_T8_sensorFreeAcceleration_X	ACCEL	n/a	60	x	T8 (sensor)	n/a	global
+sensor_T8_sensorFreeAcceleration_Y	ACCEL	n/a	60	y	T8 (sensor)	n/a	global
+sensor_T8_sensorFreeAcceleration_Z	ACCEL	n/a	60	z	T8 (sensor)	n/a	global
+sensor_Head_sensorFreeAcceleration_X	ACCEL	n/a	60	x	Head (sensor)	Frontal on forehead	global
+sensor_Head_sensorFreeAcceleration_Y	ACCEL	n/a	60	y	Head (sensor)	Frontal on forehead	global
+sensor_Head_sensorFreeAcceleration_Z	ACCEL	n/a	60	z	Head (sensor)	Frontal on forehead	global
+sensor_RightShoulder_sensorFreeAcceleration_X	ACCEL	n/a	60	x	RightShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_RightShoulder_sensorFreeAcceleration_Y	ACCEL	n/a	60	y	RightShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_RightShoulder_sensorFreeAcceleration_Z	ACCEL	n/a	60	z	RightShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_RightUpperArm_sensorFreeAcceleration_X	ACCEL	n/a	60	x	RightUpperArm (sensor)	Lateral side above elbow	global
+sensor_RightUpperArm_sensorFreeAcceleration_Y	ACCEL	n/a	60	y	RightUpperArm (sensor)	Lateral side above elbow	global
+sensor_RightUpperArm_sensorFreeAcceleration_Z	ACCEL	n/a	60	z	RightUpperArm (sensor)	Lateral side above elbow	global
+sensor_RightForeArm_sensorFreeAcceleration_X	ACCEL	n/a	60	x	RightForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_RightForeArm_sensorFreeAcceleration_Y	ACCEL	n/a	60	y	RightForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_RightForeArm_sensorFreeAcceleration_Z	ACCEL	n/a	60	z	RightForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_RightHand_sensorFreeAcceleration_X	ACCEL	n/a	60	x	RightHand (sensor)	Backside of the hand	global
+sensor_RightHand_sensorFreeAcceleration_Y	ACCEL	n/a	60	y	RightHand (sensor)	Backside of the hand	global
+sensor_RightHand_sensorFreeAcceleration_Z	ACCEL	n/a	60	z	RightHand (sensor)	Backside of the hand	global
+sensor_LeftShoulder_sensorFreeAcceleration_X	ACCEL	n/a	60	x	LeftShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_LeftShoulder_sensorFreeAcceleration_Y	ACCEL	n/a	60	y	LeftShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_LeftShoulder_sensorFreeAcceleration_Z	ACCEL	n/a	60	z	LeftShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_LeftUpperArm_sensorFreeAcceleration_X	ACCEL	n/a	60	x	LeftUpperArm (sensor)	Lateral side above elbow	global
+sensor_LeftUpperArm_sensorFreeAcceleration_Y	ACCEL	n/a	60	y	LeftUpperArm (sensor)	Lateral side above elbow	global
+sensor_LeftUpperArm_sensorFreeAcceleration_Z	ACCEL	n/a	60	z	LeftUpperArm (sensor)	Lateral side above elbow	global
+sensor_LeftForeArm_sensorFreeAcceleration_X	ACCEL	n/a	60	x	LeftForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_LeftForeArm_sensorFreeAcceleration_Y	ACCEL	n/a	60	y	LeftForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_LeftForeArm_sensorFreeAcceleration_Z	ACCEL	n/a	60	z	LeftForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_LeftHand_sensorFreeAcceleration_X	ACCEL	n/a	60	x	LeftHand (sensor)	Backside of the hand	global
+sensor_LeftHand_sensorFreeAcceleration_Y	ACCEL	n/a	60	y	LeftHand (sensor)	Backside of the hand	global
+sensor_LeftHand_sensorFreeAcceleration_Z	ACCEL	n/a	60	z	LeftHand (sensor)	Backside of the hand	global
+sensor_RightUpperLeg_sensorFreeAcceleration_X	ACCEL	n/a	60	x	RightUpperLeg (sensor)	Lateral side above the knee	global
+sensor_RightUpperLeg_sensorFreeAcceleration_Y	ACCEL	n/a	60	y	RightUpperLeg (sensor)	Lateral side above the knee	global
+sensor_RightUpperLeg_sensorFreeAcceleration_Z	ACCEL	n/a	60	z	RightUpperLeg (sensor)	Lateral side above the knee	global
+sensor_RightLowerLeg_sensorFreeAcceleration_X	ACCEL	n/a	60	x	RightLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_RightLowerLeg_sensorFreeAcceleration_Y	ACCEL	n/a	60	y	RightLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_RightLowerLeg_sensorFreeAcceleration_Z	ACCEL	n/a	60	z	RightLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_RightFoot_sensorFreeAcceleration_X	ACCEL	n/a	60	x	RightFoot (sensor)	Middle of bridge of foot	global
+sensor_RightFoot_sensorFreeAcceleration_Y	ACCEL	n/a	60	y	RightFoot (sensor)	Middle of bridge of foot	global
+sensor_RightFoot_sensorFreeAcceleration_Z	ACCEL	n/a	60	z	RightFoot (sensor)	Middle of bridge of foot	global
+sensor_LeftUpperLeg_sensorFreeAcceleration_X	ACCEL	n/a	60	x	LeftUpperLeg (sensor)	Lateral side above the knee	global
+sensor_LeftUpperLeg_sensorFreeAcceleration_Y	ACCEL	n/a	60	y	LeftUpperLeg (sensor)	Lateral side above the knee	global
+sensor_LeftUpperLeg_sensorFreeAcceleration_Z	ACCEL	n/a	60	z	LeftUpperLeg (sensor)	Lateral side above the knee	global
+sensor_LeftLowerLeg_sensorFreeAcceleration_X	ACCEL	n/a	60	x	LeftLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_LeftLowerLeg_sensorFreeAcceleration_Y	ACCEL	n/a	60	y	LeftLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_LeftLowerLeg_sensorFreeAcceleration_Z	ACCEL	n/a	60	z	LeftLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_LeftFoot_sensorFreeAcceleration_X	ACCEL	n/a	60	x	LeftFoot (sensor)	Middle of bridge of foot	global
+sensor_LeftFoot_sensorFreeAcceleration_Y	ACCEL	n/a	60	y	LeftFoot (sensor)	Middle of bridge of foot	global
+sensor_LeftFoot_sensorFreeAcceleration_Z	ACCEL	n/a	60	z	LeftFoot (sensor)	Middle of bridge of foot	global
+sensor_Pelvis_sensorMagneticField_X	MAGN	n/a	60	x	Pelvis (sensor)	Flat on the sacrum	global
+sensor_Pelvis_sensorMagneticField_Y	MAGN	n/a	60	y	Pelvis (sensor)	Flat on the sacrum	global
+sensor_Pelvis_sensorMagneticField_Z	MAGN	n/a	60	z	Pelvis (sensor)	Flat on the sacrum	global
+sensor_T8_sensorMagneticField_X	MAGN	n/a	60	x	T8 (sensor)	n/a	global
+sensor_T8_sensorMagneticField_Y	MAGN	n/a	60	y	T8 (sensor)	n/a	global
+sensor_T8_sensorMagneticField_Z	MAGN	n/a	60	z	T8 (sensor)	n/a	global
+sensor_Head_sensorMagneticField_X	MAGN	n/a	60	x	Head (sensor)	Frontal on forehead	global
+sensor_Head_sensorMagneticField_Y	MAGN	n/a	60	y	Head (sensor)	Frontal on forehead	global
+sensor_Head_sensorMagneticField_Z	MAGN	n/a	60	z	Head (sensor)	Frontal on forehead	global
+sensor_RightShoulder_sensorMagneticField_X	MAGN	n/a	60	x	RightShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_RightShoulder_sensorMagneticField_Y	MAGN	n/a	60	y	RightShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_RightShoulder_sensorMagneticField_Z	MAGN	n/a	60	z	RightShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_RightUpperArm_sensorMagneticField_X	MAGN	n/a	60	x	RightUpperArm (sensor)	Lateral side above elbow	global
+sensor_RightUpperArm_sensorMagneticField_Y	MAGN	n/a	60	y	RightUpperArm (sensor)	Lateral side above elbow	global
+sensor_RightUpperArm_sensorMagneticField_Z	MAGN	n/a	60	z	RightUpperArm (sensor)	Lateral side above elbow	global
+sensor_RightForeArm_sensorMagneticField_X	MAGN	n/a	60	x	RightForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_RightForeArm_sensorMagneticField_Y	MAGN	n/a	60	y	RightForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_RightForeArm_sensorMagneticField_Z	MAGN	n/a	60	z	RightForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_RightHand_sensorMagneticField_X	MAGN	n/a	60	x	RightHand (sensor)	Backside of the hand	global
+sensor_RightHand_sensorMagneticField_Y	MAGN	n/a	60	y	RightHand (sensor)	Backside of the hand	global
+sensor_RightHand_sensorMagneticField_Z	MAGN	n/a	60	z	RightHand (sensor)	Backside of the hand	global
+sensor_LeftShoulder_sensorMagneticField_X	MAGN	n/a	60	x	LeftShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_LeftShoulder_sensorMagneticField_Y	MAGN	n/a	60	y	LeftShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_LeftShoulder_sensorMagneticField_Z	MAGN	n/a	60	z	LeftShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_LeftUpperArm_sensorMagneticField_X	MAGN	n/a	60	x	LeftUpperArm (sensor)	Lateral side above elbow	global
+sensor_LeftUpperArm_sensorMagneticField_Y	MAGN	n/a	60	y	LeftUpperArm (sensor)	Lateral side above elbow	global
+sensor_LeftUpperArm_sensorMagneticField_Z	MAGN	n/a	60	z	LeftUpperArm (sensor)	Lateral side above elbow	global
+sensor_LeftForeArm_sensorMagneticField_X	MAGN	n/a	60	x	LeftForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_LeftForeArm_sensorMagneticField_Y	MAGN	n/a	60	y	LeftForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_LeftForeArm_sensorMagneticField_Z	MAGN	n/a	60	z	LeftForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_LeftHand_sensorMagneticField_X	MAGN	n/a	60	x	LeftHand (sensor)	Backside of the hand	global
+sensor_LeftHand_sensorMagneticField_Y	MAGN	n/a	60	y	LeftHand (sensor)	Backside of the hand	global
+sensor_LeftHand_sensorMagneticField_Z	MAGN	n/a	60	z	LeftHand (sensor)	Backside of the hand	global
+sensor_RightUpperLeg_sensorMagneticField_X	MAGN	n/a	60	x	RightUpperLeg (sensor)	Lateral side above the knee	global
+sensor_RightUpperLeg_sensorMagneticField_Y	MAGN	n/a	60	y	RightUpperLeg (sensor)	Lateral side above the knee	global
+sensor_RightUpperLeg_sensorMagneticField_Z	MAGN	n/a	60	z	RightUpperLeg (sensor)	Lateral side above the knee	global
+sensor_RightLowerLeg_sensorMagneticField_X	MAGN	n/a	60	x	RightLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_RightLowerLeg_sensorMagneticField_Y	MAGN	n/a	60	y	RightLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_RightLowerLeg_sensorMagneticField_Z	MAGN	n/a	60	z	RightLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_RightFoot_sensorMagneticField_X	MAGN	n/a	60	x	RightFoot (sensor)	Middle of bridge of foot	global
+sensor_RightFoot_sensorMagneticField_Y	MAGN	n/a	60	y	RightFoot (sensor)	Middle of bridge of foot	global
+sensor_RightFoot_sensorMagneticField_Z	MAGN	n/a	60	z	RightFoot (sensor)	Middle of bridge of foot	global
+sensor_LeftUpperLeg_sensorMagneticField_X	MAGN	n/a	60	x	LeftUpperLeg (sensor)	Lateral side above the knee	global
+sensor_LeftUpperLeg_sensorMagneticField_Y	MAGN	n/a	60	y	LeftUpperLeg (sensor)	Lateral side above the knee	global
+sensor_LeftUpperLeg_sensorMagneticField_Z	MAGN	n/a	60	z	LeftUpperLeg (sensor)	Lateral side above the knee	global
+sensor_LeftLowerLeg_sensorMagneticField_X	MAGN	n/a	60	x	LeftLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_LeftLowerLeg_sensorMagneticField_Y	MAGN	n/a	60	y	LeftLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_LeftLowerLeg_sensorMagneticField_Z	MAGN	n/a	60	z	LeftLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_LeftFoot_sensorMagneticField_X	MAGN	n/a	60	x	LeftFoot (sensor)	Middle of bridge of foot	global
+sensor_LeftFoot_sensorMagneticField_Y	MAGN	n/a	60	y	LeftFoot (sensor)	Middle of bridge of foot	global
+sensor_LeftFoot_sensorMagneticField_Z	MAGN	n/a	60	z	LeftFoot (sensor)	Middle of bridge of foot	global
+sensor_Pelvis_sensorOrientation_Q0	ORNT	n/a	60	quat_x	Pelvis (sensor)	Flat on the sacrum	global
+sensor_Pelvis_sensorOrientation_Q1	ORNT	n/a	60	quat_y	Pelvis (sensor)	Flat on the sacrum	global
+sensor_Pelvis_sensorOrientation_Q2	ORNT	n/a	60	quat_z	Pelvis (sensor)	Flat on the sacrum	global
+sensor_Pelvis_sensorOrientation_Q3	ORNT	n/a	60	quat_w	Pelvis (sensor)	Flat on the sacrum	global
+sensor_T8_sensorOrientation_Q0	ORNT	n/a	60	quat_x	T8 (sensor)	n/a	global
+sensor_T8_sensorOrientation_Q1	ORNT	n/a	60	quat_y	T8 (sensor)	n/a	global
+sensor_T8_sensorOrientation_Q2	ORNT	n/a	60	quat_z	T8 (sensor)	n/a	global
+sensor_T8_sensorOrientation_Q3	ORNT	n/a	60	quat_w	T8 (sensor)	n/a	global
+sensor_Head_sensorOrientation_Q0	ORNT	n/a	60	quat_x	Head (sensor)	Frontal on forehead	global
+sensor_Head_sensorOrientation_Q1	ORNT	n/a	60	quat_y	Head (sensor)	Frontal on forehead	global
+sensor_Head_sensorOrientation_Q2	ORNT	n/a	60	quat_z	Head (sensor)	Frontal on forehead	global
+sensor_Head_sensorOrientation_Q3	ORNT	n/a	60	quat_w	Head (sensor)	Frontal on forehead	global
+sensor_RightShoulder_sensorOrientation_Q0	ORNT	n/a	60	quat_x	RightShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_RightShoulder_sensorOrientation_Q1	ORNT	n/a	60	quat_y	RightShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_RightShoulder_sensorOrientation_Q2	ORNT	n/a	60	quat_z	RightShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_RightShoulder_sensorOrientation_Q3	ORNT	n/a	60	quat_w	RightShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_RightUpperArm_sensorOrientation_Q0	ORNT	n/a	60	quat_x	RightUpperArm (sensor)	Lateral side above elbow	global
+sensor_RightUpperArm_sensorOrientation_Q1	ORNT	n/a	60	quat_y	RightUpperArm (sensor)	Lateral side above elbow	global
+sensor_RightUpperArm_sensorOrientation_Q2	ORNT	n/a	60	quat_z	RightUpperArm (sensor)	Lateral side above elbow	global
+sensor_RightUpperArm_sensorOrientation_Q3	ORNT	n/a	60	quat_w	RightUpperArm (sensor)	Lateral side above elbow	global
+sensor_RightForeArm_sensorOrientation_Q0	ORNT	n/a	60	quat_x	RightForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_RightForeArm_sensorOrientation_Q1	ORNT	n/a	60	quat_y	RightForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_RightForeArm_sensorOrientation_Q2	ORNT	n/a	60	quat_z	RightForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_RightForeArm_sensorOrientation_Q3	ORNT	n/a	60	quat_w	RightForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_RightHand_sensorOrientation_Q0	ORNT	n/a	60	quat_x	RightHand (sensor)	Backside of the hand	global
+sensor_RightHand_sensorOrientation_Q1	ORNT	n/a	60	quat_y	RightHand (sensor)	Backside of the hand	global
+sensor_RightHand_sensorOrientation_Q2	ORNT	n/a	60	quat_z	RightHand (sensor)	Backside of the hand	global
+sensor_RightHand_sensorOrientation_Q3	ORNT	n/a	60	quat_w	RightHand (sensor)	Backside of the hand	global
+sensor_LeftShoulder_sensorOrientation_Q0	ORNT	n/a	60	quat_x	LeftShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_LeftShoulder_sensorOrientation_Q1	ORNT	n/a	60	quat_y	LeftShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_LeftShoulder_sensorOrientation_Q2	ORNT	n/a	60	quat_z	LeftShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_LeftShoulder_sensorOrientation_Q3	ORNT	n/a	60	quat_w	LeftShoulder (sensor)	Scapula (shoulder blades)	global
+sensor_LeftUpperArm_sensorOrientation_Q0	ORNT	n/a	60	quat_x	LeftUpperArm (sensor)	Lateral side above elbow	global
+sensor_LeftUpperArm_sensorOrientation_Q1	ORNT	n/a	60	quat_y	LeftUpperArm (sensor)	Lateral side above elbow	global
+sensor_LeftUpperArm_sensorOrientation_Q2	ORNT	n/a	60	quat_z	LeftUpperArm (sensor)	Lateral side above elbow	global
+sensor_LeftUpperArm_sensorOrientation_Q3	ORNT	n/a	60	quat_w	LeftUpperArm (sensor)	Lateral side above elbow	global
+sensor_LeftForeArm_sensorOrientation_Q0	ORNT	n/a	60	quat_x	LeftForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_LeftForeArm_sensorOrientation_Q1	ORNT	n/a	60	quat_y	LeftForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_LeftForeArm_sensorOrientation_Q2	ORNT	n/a	60	quat_z	LeftForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_LeftForeArm_sensorOrientation_Q3	ORNT	n/a	60	quat_w	LeftForeArm (sensor)	Lateral and flat side of the wrist	global
+sensor_LeftHand_sensorOrientation_Q0	ORNT	n/a	60	quat_x	LeftHand (sensor)	Backside of the hand	global
+sensor_LeftHand_sensorOrientation_Q1	ORNT	n/a	60	quat_y	LeftHand (sensor)	Backside of the hand	global
+sensor_LeftHand_sensorOrientation_Q2	ORNT	n/a	60	quat_z	LeftHand (sensor)	Backside of the hand	global
+sensor_LeftHand_sensorOrientation_Q3	ORNT	n/a	60	quat_w	LeftHand (sensor)	Backside of the hand	global
+sensor_RightUpperLeg_sensorOrientation_Q0	ORNT	n/a	60	quat_x	RightUpperLeg (sensor)	Lateral side above the knee	global
+sensor_RightUpperLeg_sensorOrientation_Q1	ORNT	n/a	60	quat_y	RightUpperLeg (sensor)	Lateral side above the knee	global
+sensor_RightUpperLeg_sensorOrientation_Q2	ORNT	n/a	60	quat_z	RightUpperLeg (sensor)	Lateral side above the knee	global
+sensor_RightUpperLeg_sensorOrientation_Q3	ORNT	n/a	60	quat_w	RightUpperLeg (sensor)	Lateral side above the knee	global
+sensor_RightLowerLeg_sensorOrientation_Q0	ORNT	n/a	60	quat_x	RightLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_RightLowerLeg_sensorOrientation_Q1	ORNT	n/a	60	quat_y	RightLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_RightLowerLeg_sensorOrientation_Q2	ORNT	n/a	60	quat_z	RightLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_RightLowerLeg_sensorOrientation_Q3	ORNT	n/a	60	quat_w	RightLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_RightFoot_sensorOrientation_Q0	ORNT	n/a	60	quat_x	RightFoot (sensor)	Middle of bridge of foot	global
+sensor_RightFoot_sensorOrientation_Q1	ORNT	n/a	60	quat_y	RightFoot (sensor)	Middle of bridge of foot	global
+sensor_RightFoot_sensorOrientation_Q2	ORNT	n/a	60	quat_z	RightFoot (sensor)	Middle of bridge of foot	global
+sensor_RightFoot_sensorOrientation_Q3	ORNT	n/a	60	quat_w	RightFoot (sensor)	Middle of bridge of foot	global
+sensor_LeftUpperLeg_sensorOrientation_Q0	ORNT	n/a	60	quat_x	LeftUpperLeg (sensor)	Lateral side above the knee	global
+sensor_LeftUpperLeg_sensorOrientation_Q1	ORNT	n/a	60	quat_y	LeftUpperLeg (sensor)	Lateral side above the knee	global
+sensor_LeftUpperLeg_sensorOrientation_Q2	ORNT	n/a	60	quat_z	LeftUpperLeg (sensor)	Lateral side above the knee	global
+sensor_LeftUpperLeg_sensorOrientation_Q3	ORNT	n/a	60	quat_w	LeftUpperLeg (sensor)	Lateral side above the knee	global
+sensor_LeftLowerLeg_sensorOrientation_Q0	ORNT	n/a	60	quat_x	LeftLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_LeftLowerLeg_sensorOrientation_Q1	ORNT	n/a	60	quat_y	LeftLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_LeftLowerLeg_sensorOrientation_Q2	ORNT	n/a	60	quat_z	LeftLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_LeftLowerLeg_sensorOrientation_Q3	ORNT	n/a	60	quat_w	LeftLowerLeg (sensor)	Flat on the shin bone (medial surface of the tibia)	global
+sensor_LeftFoot_sensorOrientation_Q0	ORNT	n/a	60	quat_x	LeftFoot (sensor)	Middle of bridge of foot	global
+sensor_LeftFoot_sensorOrientation_Q1	ORNT	n/a	60	quat_y	LeftFoot (sensor)	Middle of bridge of foot	global
+sensor_LeftFoot_sensorOrientation_Q2	ORNT	n/a	60	quat_z	LeftFoot (sensor)	Middle of bridge of foot	global
+sensor_LeftFoot_sensorOrientation_Q3	ORNT	n/a	60	quat_w	LeftFoot (sensor)	Middle of bridge of foot	global
+joint_jL5S1_jointAngle_X	JNTANG	deg	60	x	jL5S1 (joint)	n/a	local
+joint_jL5S1_jointAngle_Y	JNTANG	deg	60	y	jL5S1 (joint)	n/a	local
+joint_jL5S1_jointAngle_Z	JNTANG	deg	60	z	jL5S1 (joint)	n/a	local
+joint_jL4L3_jointAngle_X	JNTANG	deg	60	x	jL4L3 (joint)	n/a	local
+joint_jL4L3_jointAngle_Y	JNTANG	deg	60	y	jL4L3 (joint)	n/a	local
+joint_jL4L3_jointAngle_Z	JNTANG	deg	60	z	jL4L3 (joint)	n/a	local
+joint_jL1T12_jointAngle_X	JNTANG	deg	60	x	jL1T12 (joint)	n/a	local
+joint_jL1T12_jointAngle_Y	JNTANG	deg	60	y	jL1T12 (joint)	n/a	local
+joint_jL1T12_jointAngle_Z	JNTANG	deg	60	z	jL1T12 (joint)	n/a	local
+joint_jT9T8_jointAngle_X	JNTANG	deg	60	x	jT9T8 (joint)	n/a	local
+joint_jT9T8_jointAngle_Y	JNTANG	deg	60	y	jT9T8 (joint)	n/a	local
+joint_jT9T8_jointAngle_Z	JNTANG	deg	60	z	jT9T8 (joint)	n/a	local
+joint_jT1C7_jointAngle_X	JNTANG	deg	60	x	jT1C7 (joint)	n/a	local
+joint_jT1C7_jointAngle_Y	JNTANG	deg	60	y	jT1C7 (joint)	n/a	local
+joint_jT1C7_jointAngle_Z	JNTANG	deg	60	z	jT1C7 (joint)	n/a	local
+joint_jC1Head_jointAngle_X	JNTANG	deg	60	x	jC1Head (joint)	n/a	local
+joint_jC1Head_jointAngle_Y	JNTANG	deg	60	y	jC1Head (joint)	n/a	local
+joint_jC1Head_jointAngle_Z	JNTANG	deg	60	z	jC1Head (joint)	n/a	local
+joint_jRightT4Shoulder_jointAngle_X	JNTANG	deg	60	x	jRightT4Shoulder (joint)	n/a	local
+joint_jRightT4Shoulder_jointAngle_Y	JNTANG	deg	60	y	jRightT4Shoulder (joint)	n/a	local
+joint_jRightT4Shoulder_jointAngle_Z	JNTANG	deg	60	z	jRightT4Shoulder (joint)	n/a	local
+joint_jRightShoulder_jointAngle_X	JNTANG	deg	60	x	jRightShoulder (joint)	n/a	local
+joint_jRightShoulder_jointAngle_Y	JNTANG	deg	60	y	jRightShoulder (joint)	n/a	local
+joint_jRightShoulder_jointAngle_Z	JNTANG	deg	60	z	jRightShoulder (joint)	n/a	local
+joint_jRightElbow_jointAngle_X	JNTANG	deg	60	x	jRightElbow (joint)	n/a	local
+joint_jRightElbow_jointAngle_Y	JNTANG	deg	60	y	jRightElbow (joint)	n/a	local
+joint_jRightElbow_jointAngle_Z	JNTANG	deg	60	z	jRightElbow (joint)	n/a	local
+joint_jRightWrist_jointAngle_X	JNTANG	deg	60	x	jRightWrist (joint)	n/a	local
+joint_jRightWrist_jointAngle_Y	JNTANG	deg	60	y	jRightWrist (joint)	n/a	local
+joint_jRightWrist_jointAngle_Z	JNTANG	deg	60	z	jRightWrist (joint)	n/a	local
+joint_jLeftT4Shoulder_jointAngle_X	JNTANG	deg	60	x	jLeftT4Shoulder (joint)	n/a	local
+joint_jLeftT4Shoulder_jointAngle_Y	JNTANG	deg	60	y	jLeftT4Shoulder (joint)	n/a	local
+joint_jLeftT4Shoulder_jointAngle_Z	JNTANG	deg	60	z	jLeftT4Shoulder (joint)	n/a	local
+joint_jLeftShoulder_jointAngle_X	JNTANG	deg	60	x	jLeftShoulder (joint)	n/a	local
+joint_jLeftShoulder_jointAngle_Y	JNTANG	deg	60	y	jLeftShoulder (joint)	n/a	local
+joint_jLeftShoulder_jointAngle_Z	JNTANG	deg	60	z	jLeftShoulder (joint)	n/a	local
+joint_jLeftElbow_jointAngle_X	JNTANG	deg	60	x	jLeftElbow (joint)	n/a	local
+joint_jLeftElbow_jointAngle_Y	JNTANG	deg	60	y	jLeftElbow (joint)	n/a	local
+joint_jLeftElbow_jointAngle_Z	JNTANG	deg	60	z	jLeftElbow (joint)	n/a	local
+joint_jLeftWrist_jointAngle_X	JNTANG	deg	60	x	jLeftWrist (joint)	n/a	local
+joint_jLeftWrist_jointAngle_Y	JNTANG	deg	60	y	jLeftWrist (joint)	n/a	local
+joint_jLeftWrist_jointAngle_Z	JNTANG	deg	60	z	jLeftWrist (joint)	n/a	local
+joint_jRightHip_jointAngle_X	JNTANG	deg	60	x	jRightHip (joint)	n/a	local
+joint_jRightHip_jointAngle_Y	JNTANG	deg	60	y	jRightHip (joint)	n/a	local
+joint_jRightHip_jointAngle_Z	JNTANG	deg	60	z	jRightHip (joint)	n/a	local
+joint_jRightKnee_jointAngle_X	JNTANG	deg	60	x	jRightKnee (joint)	n/a	local
+joint_jRightKnee_jointAngle_Y	JNTANG	deg	60	y	jRightKnee (joint)	n/a	local
+joint_jRightKnee_jointAngle_Z	JNTANG	deg	60	z	jRightKnee (joint)	n/a	local
+joint_jRightAnkle_jointAngle_X	JNTANG	deg	60	x	jRightAnkle (joint)	n/a	local
+joint_jRightAnkle_jointAngle_Y	JNTANG	deg	60	y	jRightAnkle (joint)	n/a	local
+joint_jRightAnkle_jointAngle_Z	JNTANG	deg	60	z	jRightAnkle (joint)	n/a	local
+joint_jRightBallFoot_jointAngle_X	JNTANG	deg	60	x	jRightBallFoot (joint)	n/a	local
+joint_jRightBallFoot_jointAngle_Y	JNTANG	deg	60	y	jRightBallFoot (joint)	n/a	local
+joint_jRightBallFoot_jointAngle_Z	JNTANG	deg	60	z	jRightBallFoot (joint)	n/a	local
+joint_jLeftHip_jointAngle_X	JNTANG	deg	60	x	jLeftHip (joint)	n/a	local
+joint_jLeftHip_jointAngle_Y	JNTANG	deg	60	y	jLeftHip (joint)	n/a	local
+joint_jLeftHip_jointAngle_Z	JNTANG	deg	60	z	jLeftHip (joint)	n/a	local
+joint_jLeftKnee_jointAngle_X	JNTANG	deg	60	x	jLeftKnee (joint)	n/a	local
+joint_jLeftKnee_jointAngle_Y	JNTANG	deg	60	y	jLeftKnee (joint)	n/a	local
+joint_jLeftKnee_jointAngle_Z	JNTANG	deg	60	z	jLeftKnee (joint)	n/a	local
+joint_jLeftAnkle_jointAngle_X	JNTANG	deg	60	x	jLeftAnkle (joint)	n/a	local
+joint_jLeftAnkle_jointAngle_Y	JNTANG	deg	60	y	jLeftAnkle (joint)	n/a	local
+joint_jLeftAnkle_jointAngle_Z	JNTANG	deg	60	z	jLeftAnkle (joint)	n/a	local
+joint_jLeftBallFoot_jointAngle_X	JNTANG	deg	60	x	jLeftBallFoot (joint)	n/a	local
+joint_jLeftBallFoot_jointAngle_Y	JNTANG	deg	60	y	jLeftBallFoot (joint)	n/a	local
+joint_jLeftBallFoot_jointAngle_Z	JNTANG	deg	60	z	jLeftBallFoot (joint)	n/a	local
+segment_COM_centerOfMass_X	POS	m	60	x	COM (segment)	n/a	global
+segment_COM_centerOfMass_Y	POS	m	60	y	COM (segment)	n/a	global
+segment_COM_centerOfMass_Z	POS	m	60	z	COM (segment)	n/a	global

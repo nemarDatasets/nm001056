@@ -1,0 +1,20 @@
+{
+	"reference_frame": {
+		"LongName": "reference frame",
+		"Description": "reference frame in which the channels is represented.",
+		"Levels": {
+			"global": {
+				"CoordinateSystemDescription": "Global coordinate system relative to the initial calibration position of the participant at the start of the session",
+				"SpatialAxes": "ALS",
+				"RotationOrder": "ZXY",
+				"RotationRule": "right-hand"
+			},
+			"local": {
+				"CoordinateSystemDescription": "Local coordinate system for joint angles following the ISB-based coordinate system, with a local reference frame attached to the body segment. See Wu and Cavanagh (1995), Wu et al. (2002), Wu et al. (2005), and the Xsens MVN Awinda user manual for more information.",
+				"SpatialAxes": "n/a",
+				"RotationOrder": "n/a",
+				"RotationRule": "n/a"
+			}
+		}
+	}
+}

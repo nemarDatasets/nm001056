@@ -1,0 +1,13 @@
+onset	duration	type	value	explanation
+0	0	stim_event	start_run	n/a
+0	162	gait_task	FOG_Course	n/a
+60.033	0	stim_event	start_block	n/a
+61.583	0	gait_event	start_walking	n/a
+80.833	0	gait_event	doorway	n/a
+98.367	1.567	gait_event	turn_180_L	n/a
+117.781	4.479	Unexpected_movements	stopped walking	n/a
+120.983	0	gait_event	doorway	n/a
+138.85	1.8	gait_event	turn_180_R	n/a
+159.217	0	gait_event	stop_walking	n/a
+159.4	0	stim_event	stop_block	n/a
+162	34.433	excluded_window	n/a	xsens sensor fell off

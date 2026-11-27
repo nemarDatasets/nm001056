@@ -1,0 +1,12 @@
+onset	duration	type	value	explanation
+-0.001	173.883	gait_task	FOG_Course	n/a
+0	0	stim_event	start_run	n/a
+60.055	0	stim_event	start_block	n/a
+61.972	0	gait_event	start_walking	n/a
+79.881	0	gait_event	doorway	n/a
+97.833	2.217	gait_event	turn_180_R	n/a
+117.871	0	gait_event	doorway	n/a
+137.25	2	gait_event	turn_180_L	n/a
+158.767	0	gait_event	stop_walking	n/a
+159.03	0	stim_event	stop_block	n/a
+173.882	0	stim_event	stop_run	n/a

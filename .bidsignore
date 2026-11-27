@@ -1,0 +1,7 @@
+*.pdf
+*motion*
+code/
+sourcedata/
+derivatives/
+.nemar/
+.github/
