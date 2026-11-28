@@ -1,9 +1,51 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
+  "title": "Cortical activity measured with fNIRS related to freezing of gait in Parkinsons disease.",
+  "description": "This dataset contains raw fNIRS and full-body motion capture recordings from 22 people with Parkinson's disease and self-reported daily freezing of gait, and from 22 control participants. Participants walked along a corridor, made 180-degree turns, passed through a narrow doorway, and carried out instructed stops and starts. The fNIRS channels covered motor, premotor, supplementary motor, prefrontal and posterior parietal cortices. The data were collected to study cortical activity related to stopping and freezing of gait.",
+  "methods_description": "fNIRS was recorded with an Artinis multichannel system (48 long and 16 short separation channels) bilaterally over motor, premotor, supplementary motor, prefrontal and posterior parietal areas. Optode and landmark positions were extracted from 3D head scans made with a Structure Sensor. Body motion was captured with an Xsens system of 17 IMUs. Participants completed about 4 runs of 6.5 min each. The fNIRS data were resampled from 50 to 60 Hz and synchronized with the motion data. Events were taken from motion data, video annotation, and the stimulus presentation file.",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Original Dataset Authors (see SourceDatasets)": {}
+    "Original Dataset Authors (see SourceDatasets)": {},
+    "H.M. Cockx": {},
+    "R. Oostenveld": {},
+    "Y.A. Flórez R": {},
+    "B.R. Bloem": {},
+    "I.G.M. (Ian) Cameron": {},
+    "R.J.A. van Wezel": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "freezing of gait"
+    },
+    {
+      "term": "motion capture"
+    },
+    {
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+    },
+    {
+      "term": "Gait",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.34973/k7ce-6n58",
@@ -43,15 +85,12 @@
       "award_title": "PROMPT project"
     }
   ],
-  "title": "Cortical activity measured with fNIRS related to freezing of gait in Parkinsons disease.",
-  "license": "CC-BY-SA-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "Motion Dataset",
   "modalities": [
     "motion",
     "nirs"
   ],
-  "resource_type_specific": "Motion Dataset",
   "sizes": [
     "30.84 GB (367 files)"
   ],
@@ -61,36 +100,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) and full-body motion capture recordings from 22 people with Parkinson's disease who report daily freezing of gait and 22 control participants. Participants walked along a corridor with 180-degree turns, a narrow doorway, and instructed stops and starts, to probe stopping-related cortical activity. One additional participant with Parkinson's disease did not consent to data sharing and is excluded from the dataset. The data support investigation of cortical mechanisms underlying freezing of gait.",
-  "methods_description": "fNIRS was recorded with an Artinis multichannel device (48 long and 16 short separation channels) over motor, premotor, supplementary motor, prefrontal and posterior parietal cortex. Optode positions were derived from 3D head scans (Structure Sensor) and localized with FieldTrip. Motion was recorded with an Xsens full-body system of 17 IMUs. Each participant completed about four runs of 6.5 minutes. The fNIRS data were resampled from 50 to 60 Hz and synchronized with the motion data.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Parkinson Disease",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Gait Disorders, Neurologic",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "freezing of gait"
-    },
-    {
-      "term": "motion capture"
-    },
-    {
-      "term": "walking"
-    },
-    {
-      "term": "motor control"
-    }
-  ],
-  "source_hash": "3d58f08e55dd8db871f3cdf12de1ef261cfc90b8fe46aa43fd6782d456cbee95"
+  "source_hash": "f24d6ea14ae9fb6e36df0883c30ea023f606637f3f7e7084801615eb6f0d280a"
 }
