@@ -24,3 +24,7 @@ Motion data was collected with a full-body motion capture system (Xsens) consist
 The fNIRS and motion data was minimally processed (fNIRS data resampled from 50 to 60 Hz) and synchronized, so all runs start on time point 0.
 
 Events were either extracted from the motion data, annotated based on videos, or extracted from the stimulus presentation file generated during the experiment (see events.json).
+
+## Dataset type: derivative
+- dataset_description.json says DatasetType "derivative" because the release holds optical density, not measured light intensities. The values are those of the release, unchanged.
+- The source describes the files as raw data (release README: "This dataset includes the raw data of 22 participants with Parkinson's disease and self-reported daily freezing, and 22 control participants"); the SNIRF files of the release hold optical density (BIDS channel type NIRSCWOPTICALDENSITY), not light intensities. How the optical density was computed from the measured intensities is not described by the source.

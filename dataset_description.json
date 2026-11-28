@@ -9,7 +9,7 @@
     "R.J.A. van Wezel"
   ],
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "EthicsApprovals": [
     "The medical ethics committee Arnhem-Nijmegen approved of the study (NL70915.091.19). All procedures were conducted in the respect of the Declaration of Helsinki and the Medical Research Involving Human Subjects Act (WMO). Data handling followed the General Data Protection Regulation (EU GDPR). All participants provided written informed consent before participating. (osf_preprint_pdf:10.31219/osf.io/uvazs (published Brain Communications 2024 doi:10.1093/braincomms/fcae259 PMC11369826))"
   ],
@@ -17,6 +17,10 @@
     "Operational Program European Regional Development Fund (OP ERDF) (PROMPT project, PROJ-00872)"
   ],
   "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds optical density and no measured light intensities; this copy converts the released values unchanged. The source describes the files as raw data (release README: \"This dataset includes the raw data of 22 participants with Parkinson's disease and self-reported daily freezing, and 22 control participants\"); the SNIRF files of the release hold optical density (BIDS channel type NIRSCWOPTICALDENSITY), not light intensities. How the optical density was computed from the measured intensities is not described by the source."
+    },
     {
       "Name": "FieldTrip",
       "Description": "data2bids converter",
@@ -30,7 +34,7 @@
       "URL": "https://doi.org/10.34973/k7ce-6n58"
     }
   ],
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "ReferencesAndLinks": [
     "https://data.ru.nl/collections/di/dcn/DSC_626810_0022_600",
     "https://doi.org/10.31219/osf.io/uvazs,10.1093/braincomms/fcae259"
