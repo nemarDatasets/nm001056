@@ -1,7 +1,12 @@
 {
   "Name": "Cortical activity measured with fNIRS related to freezing of gait in Parkinsons disease.",
   "Authors": [
-    "Original Dataset Authors (see SourceDatasets)"
+    "H.M. Cockx",
+    "R. Oostenveld",
+    "Y.A. Flórez R",
+    "B.R. Bloem",
+    "I.G.M. (Ian) Cameron",
+    "R.J.A. van Wezel"
   ],
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
