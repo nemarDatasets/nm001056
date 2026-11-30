@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Cortical activity measured with fNIRS related to freezing of gait in Parkinsons disease.",
-  "description": "This dataset contains fNIRS and full-body motion capture recordings from 22 people with Parkinson's disease and self-reported daily freezing of gait, and from 22 control participants. Participants walked along a corridor with 180 degree turns, a narrow doorway, and instructed stops and starts. The fNIRS data are stored as optical density, as released by the original depositors, rather than as measured light intensities. The data support investigation of cortical activity related to freezing of gait and stopping-related processes.",
-  "methods_description": "fNIRS was recorded with an Artinis multichannel device (48 long and 16 short separation channels) over motor, premotor, supplementary motor, prefrontal and posterior parietal cortices. Optode positions were extracted from 3D head scans (Structure Sensor) using FieldTrip. Motion was captured with a 17-IMU Xsens system (MVN Awinda). Participants completed about 4 runs of 6.5 min each. fNIRS data were resampled from 50 to 60 Hz and synchronized with the motion data. Events were derived from motion data, video annotation, or the stimulus file.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) and full-body motion capture recordings from 22 people with Parkinson's disease who report daily freezing of gait and 22 control participants. The fNIRS data are provided as optical density (not measured light intensities). Participants walked along a corridor, passed through a narrow doorway, made 180 degree turns, and made instructed stops and starts. The data support investigation of cortical activity related to stopping and freezing of gait.",
+  "methods_description": "fNIRS was recorded with a multichannel Artinis system (48 long and 16 short separation channels) over motor, premotor, supplementary motor, prefrontal and posterior parietal cortices. Optode positions were extracted from 3D head scans (Structure Sensor) using FieldTrip. Full-body motion was captured with 17 Xsens IMUs. Each participant completed about 4 runs of 6.5 min. fNIRS data were resampled from 50 to 60 Hz and synchronized with the motion data. Events were derived from motion data, video annotation, or the stimulus file.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -31,18 +31,10 @@
       "term": "motion capture"
     },
     {
-      "term": "Gait",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
-    },
-    {
-      "term": "motor inhibition"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "walking"
+    },
+    {
+      "term": "motor cortex"
     }
   ],
   "related_identifiers": [
@@ -95,9 +87,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0269a69213ee7bee0bdd12793cb15dffb5c6ee5be1e267aae002744ff4f78ebe"
+  "source_hash": "701a146fa10ad5a5220679111123f5a3491d4fc6c8f1b9f555b25fc7c792c19a"
 }
