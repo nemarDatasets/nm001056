@@ -39,5 +39,6 @@
     "https://data.ru.nl/collections/di/dcn/DSC_626810_0022_600",
     "https://doi.org/10.31219/osf.io/uvazs,10.1093/braincomms/fcae259"
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "DatasetDOI": "10.82901/nemar.nm001056"
 }
